@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>The story behind simUT | simUT</title>
+<title>Story: why we built it | simUT by ROBINSPECT Systems</title>
 <meta name="description" content="Why an NDT engineer built simUT, a new ultrasonic beam simulation engine for inspection preparation, and where it goes next: sensitivity maps and more."/>
 <link rel="canonical" href="https://robinspect-systems.com/simut/story/"/>
 <link rel="alternate" hreflang="en" href="https://robinspect-systems.com/simut/story/"/>
@@ -14,14 +14,14 @@
 <meta property="og:locale" content="en_US"/>
 <meta property="og:locale:alternate" content="fr_FR"/>
 <meta property="og:url" content="https://robinspect-systems.com/simut/story/"/>
-<meta property="og:title" content="The story behind simUT | simUT"/>
+<meta property="og:title" content="Story: why we built it | simUT by ROBINSPECT Systems"/>
 <meta property="og:description" content="Why an NDT engineer built simUT, a new ultrasonic beam simulation engine for inspection preparation, and where it goes next: sensitivity maps and more."/>
 <meta property="og:image" content="https://robinspect-systems.com/simut/media/simut-og-en-1200x630.jpg"/>
 <meta property="og:image:width" content="1200"/>
 <meta property="og:image:height" content="630"/>
 <meta property="og:image:alt" content="simUT ultrasonic beam field map"/>
 <meta name="twitter:card" content="summary_large_image"/>
-<meta name="twitter:title" content="The story behind simUT | simUT"/>
+<meta name="twitter:title" content="Story: why we built it | simUT by ROBINSPECT Systems"/>
 <meta name="twitter:description" content="Why an NDT engineer built simUT, a new ultrasonic beam simulation engine for inspection preparation, and where it goes next: sensitivity maps and more."/>
 <meta name="twitter:image" content="https://robinspect-systems.com/simut/media/simut-og-en-1200x630.jpg"/>
 <link rel="icon" href="/simut/favicon.ico" sizes="any"/>
@@ -53,7 +53,7 @@
   <div class="wrap page">
     <nav class="crumb"><a href="/simut/">simUT</a><span>/</span><span>Story</span></nav>
     <div class="mono" style="margin-top:1.2rem">Story &amp; direction</div>
-    <h1 class="font-display">Why we built simUT, and where it's going</h1>
+    <h1 class="font-display">Why we built <span class="simut-name">simUT</span>, and where it's going</h1>
     <p class="lead">simUT is ultrasonic beam simulation software for NDT, built by ROBINSPECT SYSTEMS, LLC. It began as a field engineer's answer to a simple problem: simulation should help you prepare an inspection, not slow you down.</p>
 
     <div class="story-grid">
@@ -62,7 +62,7 @@
         <figcaption>A beam field computed in simUT: 32-element linear array, UTPA focusing with beam steering.</figcaption>
       </figure>
     <div class="copy">
-      <h2 class="font-display">Where simUT comes from</h2>
+      <h2 class="font-display">Where <span class="simut-name">simUT</span> comes from</h2>
       <div class="founder-mini"><p><strong>Vincent Pretet</strong>, Founder, ROBINSPECT SYSTEMS, LLC. NDT engineer since 2019, mostly in the nuclear industry.</p></div>
       <p>Vincent Pretet has worked in NDT since 2019, mostly in the nuclear industry. In 2022 his work moved into phased array UT, and with it into imaging methods, simulation and the post-processing of raw data.</p>
       <p>That's where the friction started. Every inspection had to be prepared, every project had to be justified, and every result had to be understood. Simulation was the right tool for all three, but it rarely felt like one. Computations were slow to optimize, the software was hard to drive, and getting a usable answer took more time than it should. simUT started from that frustration.</p>
@@ -70,7 +70,7 @@
       <p>The need for UT simulation keeps growing. Teams use it to prepare inspections, to scope and defend projects, and to understand what they actually see in the data.</p>
       <p>Existing solutions are complete, but they're also complex and expensive. They assume a trained specialist at the keyboard and a budget to match. That leaves a large part of the market without access: smaller inspection companies, technicians who need an answer rather than a modelling project, and engineers who simply want to check a beam before they go on site.</p>
       <p>simUT is meant for them, as well as for experienced simulation users who want a faster, more direct tool.</p>
-      <h2 class="font-display">How simUT is built</h2>
+      <h2 class="font-display">How <span class="simut-name">simUT</span> is built</h2>
       <p>simUT isn't a new interface on top of old code. It's a completely new engine, designed from the start around a few principles.</p>
       <ul>
         <li><strong>Built for parallel computing.</strong> The architecture uses native multithreading, and computations can run on the GPU. The aim is simple: less waiting between a change in the setup and a result you can read.</li>
@@ -78,7 +78,7 @@
         <li><strong>Honest about its scope.</strong> simUT shows what the model computes and what it doesn't. A beam field map isn't a full inspection simulation, and the software says so.</li>
         <li><strong>Checked before it ships.</strong> No module leaves beta until its results have been checked against independent references.</li>
       </ul>
-      <h2 class="font-display">Where simUT is going</h2>
+      <h2 class="font-display">Where <span class="simut-name">simUT</span> is going</h2>
       <p>Today, simUT computes the ultrasonic beam field for single-element and phased array probes, in contact, in immersion and with a wedge, on flat parts.</p>
       <p>The modules that follow build on that field computation, in this order:</p>
       <ol>
@@ -104,7 +104,7 @@
 <div class="lb" id="lightbox" role="dialog" aria-modal="true" aria-hidden="true" aria-label="Close image">
   <button class="lb-close" type="button" data-lb-close aria-label="Close image">×</button>
   <div>
-    <img data-lb-img alt=""/>
+    <img data-lb-img alt="" width="1200" height="800"/>
     <p class="lb-cap" data-lb-cap></p>
   </div>
 </div>

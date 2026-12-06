@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>L’histoire de simUT | simUT</title>
+<title>L’histoire du simulateur | simUT by ROBINSPECT Systems</title>
 <meta name="description" content="Pourquoi un ingénieur CND a créé simUT, un nouveau moteur de simulation de faisceau ultrasonore pour préparer les inspections, et la suite du projet."/>
 <link rel="canonical" href="https://robinspect-systems.com/fr/simut/histoire/"/>
 <link rel="alternate" hreflang="en" href="https://robinspect-systems.com/simut/story/"/>
@@ -14,14 +14,14 @@
 <meta property="og:locale" content="fr_FR"/>
 <meta property="og:locale:alternate" content="en_US"/>
 <meta property="og:url" content="https://robinspect-systems.com/fr/simut/histoire/"/>
-<meta property="og:title" content="L’histoire de simUT | simUT"/>
+<meta property="og:title" content="L’histoire du simulateur | simUT by ROBINSPECT Systems"/>
 <meta property="og:description" content="Pourquoi un ingénieur CND a créé simUT, un nouveau moteur de simulation de faisceau ultrasonore pour préparer les inspections, et la suite du projet."/>
 <meta property="og:image" content="https://robinspect-systems.com/simut/media/simut-og-fr-1200x630.jpg"/>
 <meta property="og:image:width" content="1200"/>
 <meta property="og:image:height" content="630"/>
 <meta property="og:image:alt" content="simUT, carte de champ ultrasonore"/>
 <meta name="twitter:card" content="summary_large_image"/>
-<meta name="twitter:title" content="L’histoire de simUT | simUT"/>
+<meta name="twitter:title" content="L’histoire du simulateur | simUT by ROBINSPECT Systems"/>
 <meta name="twitter:description" content="Pourquoi un ingénieur CND a créé simUT, un nouveau moteur de simulation de faisceau ultrasonore pour préparer les inspections, et la suite du projet."/>
 <meta name="twitter:image" content="https://robinspect-systems.com/simut/media/simut-og-fr-1200x630.jpg"/>
 <link rel="icon" href="/simut/favicon.ico" sizes="any"/>
@@ -53,7 +53,7 @@
   <div class="wrap page">
     <nav class="crumb"><a href="/fr/simut/">simUT</a><span>/</span><span>Histoire</span></nav>
     <div class="mono" style="margin-top:1.2rem">Histoire et cap</div>
-    <h1 class="font-display">Pourquoi simUT existe, et où il va</h1>
+    <h1 class="font-display">Pourquoi <span class="simut-name">simUT</span> existe, et où il va</h1>
     <p class="lead">simUT est un logiciel de simulation de faisceau ultrasonore pour le CND, développé par ROBINSPECT SYSTEMS, LLC. Il est né d’un constat de terrain tout simple : la simulation devrait aider à préparer une inspection, pas la ralentir.</p>
 
     <div class="story-grid">
@@ -62,7 +62,7 @@
         <figcaption>Un champ calculé dans simUT : barrette linéaire 32 éléments, focalisation UTPA avec déflexion.</figcaption>
       </figure>
     <div class="copy">
-      <h2 class="font-display">D’où vient simUT</h2>
+      <h2 class="font-display">D’où vient <span class="simut-name">simUT</span></h2>
       <div class="founder-mini"><p><strong>Vincent Pretet</strong>, fondateur de ROBINSPECT SYSTEMS, LLC. Ingénieur CND depuis 2019, essentiellement dans le nucléaire.</p></div>
       <p>Vincent Pretet travaille dans le CND depuis 2019, essentiellement dans le nucléaire. En 2022, il passe aux ultrasons multiéléments (UT PA), et avec eux aux méthodes d’imagerie, à la simulation et au post-traitement de données brutes.</p>
       <p>C’est là que les frictions commencent. Chaque inspection doit être préparée, chaque projet justifié, chaque résultat compris. La simulation est l’outil qu’il faut pour les trois, mais elle se laisse rarement utiliser comme un outil. Les calculs sont difficiles à optimiser, les logiciels sont compliqués à prendre en main, et obtenir une réponse exploitable prend plus de temps qu’il ne faudrait. simUT est parti de cette frustration.</p>
@@ -70,7 +70,7 @@
       <p>Les besoins en simulation UT ne cessent de croître. On s’en sert pour préparer les inspections, pour cadrer et défendre un projet, et pour comprendre ce que l’on voit réellement dans les données.</p>
       <p>Les solutions existantes sont complètes, mais elles sont aussi complexes et chères. Elles supposent un spécialiste formé devant l’écran, et le budget qui va avec. Toute une partie du marché reste donc à l’écart : les petites sociétés d’inspection, les techniciens qui ont besoin d’une réponse plutôt que d’un projet de modélisation, les ingénieurs qui veulent simplement vérifier un faisceau avant de partir sur site.</p>
       <p>simUT s’adresse à eux, comme aux utilisateurs expérimentés de la simulation qui veulent un outil plus rapide et plus direct.</p>
-      <h2 class="font-display">Comment simUT est construit</h2>
+      <h2 class="font-display">Comment <span class="simut-name">simUT</span> est construit</h2>
       <p>simUT n’est pas une nouvelle interface posée sur du code ancien. C’est un moteur entièrement nouveau, conçu dès le départ autour de quelques principes.</p>
       <ul>
         <li><strong>Pensé pour le calcul parallèle.</strong> L’architecture gère nativement le multithreading, et les calculs peuvent tourner sur GPU. L’objectif est simple : moins d’attente entre une modification du paramétrage et un résultat lisible.</li>
@@ -78,7 +78,7 @@
         <li><strong>Clair sur ce qu’il fait.</strong> simUT montre ce que le modèle calcule et ce qu’il ne calcule pas. Une carte de champ n’est pas une simulation d’inspection complète, et le logiciel le dit.</li>
         <li><strong>Vérifié avant de sortir.</strong> Aucun module ne quitte la bêta avant que ses résultats aient été comparés à des références indépendantes.</li>
       </ul>
-      <h2 class="font-display">Où va simUT</h2>
+      <h2 class="font-display">Où va <span class="simut-name">simUT</span></h2>
       <p>Aujourd’hui, simUT calcule le champ ultrasonore rayonné par les sondes mono-élément et multiéléments, au contact, en immersion et sur sabot, sur pièces planes.</p>
       <p>Les modules suivants s’appuient sur ce calcul de champ, dans cet ordre :</p>
       <ol>
@@ -104,7 +104,7 @@
 <div class="lb" id="lightbox" role="dialog" aria-modal="true" aria-hidden="true" aria-label="Fermer l’image">
   <button class="lb-close" type="button" data-lb-close aria-label="Fermer l’image">×</button>
   <div>
-    <img data-lb-img alt=""/>
+    <img data-lb-img alt="" width="1200" height="800"/>
     <p class="lb-cap" data-lb-cap></p>
   </div>
 </div>

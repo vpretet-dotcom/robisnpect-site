@@ -145,3 +145,4 @@ h2.display{margin:.8rem 0 0;font-size:2.4rem;line-height:1}
 
 
 .more.three{grid-template-columns:1fr}@media(min-width:800px){.more.three{grid-template-columns:repeat(3,1fr)}}
+.simut-name,.desk a[href="/simut/"],.desk a[href="/fr/simut/"]{text-transform:none}

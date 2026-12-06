@@ -6,6 +6,13 @@
       var open = mobile.classList.toggle("open");
       btn.setAttribute("aria-expanded", open ? "true" : "false");
     });
+    document.addEventListener("keydown", function (e) {
+      if ((e.key === "Escape" || e.key === "Esc") && mobile.classList.contains("open")) {
+        mobile.classList.remove("open");
+        btn.setAttribute("aria-expanded", "false");
+        btn.focus();
+      }
+    });
   }
 
   /* Lightbox: open framed shots, close on Esc, backdrop tap, or the close button. */

@@ -20,7 +20,7 @@
   .cta-short{display:none}
 }
 
-/* Home hero: copy left, field map right; on mobile the shot sits under the H1. */
+/* Home hero: copy left, field map right; on mobile the copy and the beta CTA come first, the shot follows. */
 .hero-home{padding-block:7rem 3.2rem}
 .hero-split{display:grid;gap:1.6rem;align-items:center}
 @media(min-width:1024px){
@@ -29,11 +29,9 @@
 .hero-copy{display:contents}
 .hero-copy .mono{order:1}
 .hero-copy h1{order:2}
-.hero-shot{order:3}
-.hero-copy .lead,
+.hero-copy .lead{order:3}
 .hero-copy .ctas{order:4}
-.hero-copy .lead{order:4}
-.hero-copy .ctas{order:5}
+.hero-shot{order:5}
 @media(min-width:1024px){
   .hero-copy{display:block;order:initial}
   .hero-shot{order:initial}
@@ -280,3 +278,4 @@ html:has(.mobile.open){overflow:hidden}
 .tz-video.tz-video-shot{aspect-ratio:1080/939;max-width:56rem;background:#1c2025}
 .tz-video.tz-video-shot img{object-fit:contain}
 .tz-cap{max-width:56rem;margin:.7rem 0 0;color:var(--muted);font-size:.84rem;line-height:1.5}
+.center{padding-inline:1.25rem}
