@@ -28,7 +28,7 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png"/>
 <link rel="preload" href="/fonts/barlow-condensed-latin-b57619.woff2" as="font" type="font/woff2" crossorigin/>
 <link rel="stylesheet" href="/fonts/fonts.css?v=20261110b"/>
-<link rel="stylesheet" href="/inner.css?v=20261111dim"/>
+<link rel="stylesheet" href="/inner.css?v=20261205a"/>
 
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://robinspect-systems.com/"},{"@type":"ListItem","position":2,"name":"About","item":"https://robinspect-systems.com/about/"}]}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","@id":"https://robinspect-systems.com/#organization","name":"ROBINSPECT Systems","legalName":"ROBINSPECT SYSTEMS, LLC","alternateName":"ROBINSPECT","url":"https://robinspect-systems.com","logo":"https://robinspect-systems.com/media/fond-noir.webp","image":"https://robinspect-systems.com/og-image.jpg","description":"Robotic NDT integrator for contact ultrasonic testing: ROBINSPECT Systems integrates multi-brand 6-axis cells, contact UT on the filmed lab demo, PAUT and TFM demonstrated on real hardware. Based in Orlando, Florida, USA, also active in Europe.","email":"vpretet@robinspect-systems.com","foundingDate":"2026","areaServed":["Europe","United States"],"address":{"@type":"PostalAddress","streetAddress":"255 S. Orange Avenue, Suite 104, #1039","addressLocality":"Orlando","addressRegion":"FL","postalCode":"32801","addressCountry":"US"},"founder":{"@type":"Person","name":"Vincent Pretet","jobTitle":"Founder & CEO","email":"vpretet@robinspect-systems.com"},"sameAs":["https://www.linkedin.com/company/robinspect/"],"knowsAbout":["Non-destructive testing","Robotic NDT","Ultrasonic testing","PAUT","TFM","Phased array ultrasonic testing","Total focusing method","6-axis robotics","CND robotisé"]}</script>
@@ -44,7 +44,7 @@
               <a href="../fr/a-propos/" hreflang="fr">FR</a>
             </div>
       <a class="btn desk-cta" href="/contact/#geometry">Send us your part</a>
-      <button class="menu-btn" id="menuBtn" type="button" aria-label="Menu">☰</button>
+      <button class="menu-btn" id="menuBtn" type="button" aria-label="Menu" aria-expanded="false" aria-controls="mobile">☰</button>
     </div>
   </div>
   <div class="mobile wrap" id="mobile"><a href="/platform/">Platform</a><a href="/about/" class="on">About</a><a href="/watch/">Watch</a><a href="/try/">Try</a><a href="/simut/">simUT</a><a href="/faq/">FAQ</a><a href="/contact/">Contact</a><a href="/meet/">Meet us</a><span style="display:inline-flex;flex-direction:column;align-items:flex-start;gap:.35rem"><a class="btn" style="margin-top:.5rem" href="/contact/#geometry">Send us your part</a><span class="note">CAD file or the physical part, either works.</span></span></div>
@@ -105,7 +105,7 @@
   <div class="ft-links"><a href="/platform/">Platform</a> · <a href="/about/">About</a> · <a href="/watch/">Watch</a> · <a href="/try/">Try</a> · <a href="/faq/">FAQ</a> · <a href="/contact/">Contact</a> · <a href="/meet/">Meet us</a> · <a href="https://www.linkedin.com/company/robinspect/">LinkedIn</a><br/>Use cases · <a href="/weld/">Weld inspection</a> · <a href="/aerospace/">Curved geometry</a> · <a href="/energy/">Constrained sites</a></div>
 </div></footer>
 <script>
-(function(){var b=document.getElementById('menuBtn'),m=document.getElementById('mobile');if(b&&m)b.addEventListener('click',function(){m.classList.toggle('open');});})();
+(function(){var b=document.getElementById('menuBtn'),m=document.getElementById('mobile'),h=document.getElementById('topbar');if(!b||!m)return;function set(o){m.classList.toggle('open',o);if(h)h.classList.toggle('open',o);b.setAttribute('aria-expanded',o?'true':'false');}b.addEventListener('click',function(){set(!m.classList.contains('open'));});document.addEventListener('keydown',function(e){if((e.key==='Escape'||e.key==='Esc')&&m.classList.contains('open')){set(false);b.focus();}});})();
 </script>
 </body>
 </html>

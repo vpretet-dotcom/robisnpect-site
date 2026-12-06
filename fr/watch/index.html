@@ -103,10 +103,12 @@ footer{border-top:1px solid var(--line);padding:2rem 0;font-size:.875rem;color:v
 @media(min-width:1100px){.menu-btn{display:none}}
 .desk-cta{display:none}
 @media(min-width:1100px){.desk-cta{display:inline-flex}}
-.mobile{display:none;flex-direction:column;gap:.35rem;padding:0 0 1rem;border-bottom:1px solid var(--line)}
+.mobile{display:none;flex-direction:column;gap:.35rem;padding:0 1.25rem 1rem;border-bottom:1px solid var(--line)}
 .mobile.open{display:flex}
 .mobile a{padding:.55rem 0;color:var(--muted);font-size:.9rem}
 .mobile a.on,.mobile a:hover{color:var(--gold)}
+.mobile a.btn,.mobile a.btn:hover{color:var(--ink)}
+@media(min-width:768px){.mobile{padding-inline:2rem}}
 .ft{display:flex;flex-direction:column;gap:.75rem}
 
 
@@ -128,7 +130,7 @@ footer{border-top:1px solid var(--line);padding:2rem 0;font-size:.875rem;color:v
         <a href="/fr/watch/" class="on" hreflang="fr">FR</a>
       </div>
       <a class="btn desk-cta" href="/fr/contact/#geometry">Envoyer votre pièce</a>
-      <button class="menu-btn" id="menuBtn" type="button" aria-label="Menu">☰</button>
+      <button class="menu-btn" id="menuBtn" type="button" aria-label="Menu" aria-expanded="false" aria-controls="mobile">☰</button>
     </div>
   </div>
   <div class="mobile wrap" id="mobile"><a href="/fr/plateforme/">Plateforme</a><a href="/fr/a-propos/">À propos</a><a href="/fr/watch/" class="on">Démo</a><a href="/fr/try/">Simulateur</a><a href="/fr/simut/">simUT</a><a href="/fr/faq/">FAQ</a><a href="/fr/contact/">Contact</a><a href="/fr/rdv/">Nous rencontrer</a><span style="display:inline-flex;flex-direction:column;align-items:flex-start;gap:.35rem"><a class="btn" style="margin-top:.5rem" href="/fr/contact/#geometry">Envoyer votre pièce</a><span class="note">Fichier CAO ou pièce physique, les deux marchent.</span></span></div>
@@ -192,7 +194,7 @@ footer{border-top:1px solid var(--line);padding:2rem 0;font-size:.875rem;color:v
   <div>© 2026 ROBINSPECT Systems — Intégrateur · <span style="white-space:nowrap">Orlando, Floride, États-Unis · Europe</span></div>
   <div class="ft-links"><a href="/fr/plateforme/">Plateforme</a> · <a href="/fr/a-propos/">À propos</a> · <a href="/fr/watch/">Démo</a> · <a href="/fr/try/">Simulateur</a> · <a href="/fr/faq/">FAQ</a> · <a href="/fr/contact/">Contact</a> · <a href="/fr/rdv/">Nous rencontrer</a> · <a href="https://www.linkedin.com/company/robinspect/">LinkedIn</a><br/>Cas d’usage · <a href="/fr/soudure/">Soudure</a> · <a href="/fr/aero/">Géométrie courbe</a> · <a href="/fr/contraint/">Milieu contraint</a></div>
 </div></footer>
-<script>(function(){var b=document.getElementById('menuBtn'),m=document.getElementById('mobile');if(b&&m)b.addEventListener('click',function(){m.classList.toggle('open');});})();</script>
+<script>(function(){var b=document.getElementById('menuBtn'),m=document.getElementById('mobile'),h=document.getElementById('topbar');if(!b||!m)return;function set(o){m.classList.toggle('open',o);if(h)h.classList.toggle('open',o);b.setAttribute('aria-expanded',o?'true':'false');}b.addEventListener('click',function(){set(!m.classList.contains('open'));});document.addEventListener('keydown',function(e){if((e.key==='Escape'||e.key==='Esc')&&m.classList.contains('open')){set(false);b.focus();}});})();</script>
 <script src="/player.js"></script>
 </body>
 </html>

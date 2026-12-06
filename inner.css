@@ -60,10 +60,11 @@ footer{border-top:1px solid var(--line);padding:2rem 0;font-size:.875rem;color:v
 @media(min-width:1100px){.menu-btn{display:none}}
 .desk-cta{display:none}
 @media(min-width:1100px){.desk-cta{display:inline-flex}}
-.mobile{display:none;flex-direction:column;gap:.35rem;padding:0 0 1rem;border-bottom:1px solid var(--line)}
+.mobile{display:none;flex-direction:column;gap:.35rem;padding:0 1.25rem 1rem;border-bottom:1px solid var(--line)}
 .mobile.open{display:flex}
 .mobile a{padding:.55rem 0;color:var(--muted);font-size:.9rem}
 .mobile a.on,.mobile a:hover{color:var(--gold)}
+.mobile a.btn,.mobile a.btn:hover{color:var(--ink)}
 .ft-links{width:100%;font-size:.8rem;color:var(--dim);margin-top:.5rem}
 .ft-links a{color:var(--muted)}
 .ft-links a:hover{color:var(--gold)}
