@@ -47,8 +47,6 @@
           return (
             '<button type="button" class="chap" data-jump="' +
             c.t +
-            '" aria-label="' +
-            c.title +
             '">' +
             '<span class="t">' +
             fmt(c.t) +
@@ -98,7 +96,7 @@
       root.classList.toggle("is-playing", playing);
       if (overlay) overlay.classList.toggle("hide", playing);
       if (playBtn) {
-        playBtn.setAttribute("aria-label", playing ? playBtn.getAttribute("data-pause-label") : playBtn.getAttribute("data-play-label"));
+        playBtn.setAttribute("aria-label", playing ? (playBtn.getAttribute("data-pause-label") || "Pause") : (playBtn.getAttribute("data-play-label") || "Play"));
         playBtn.innerHTML = playing
           ? '<svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="6" y="5" width="4" height="14"/><rect x="14" y="5" width="4" height="14"/></svg>'
           : '<svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>';

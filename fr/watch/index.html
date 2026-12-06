@@ -77,8 +77,8 @@ h1{margin:.7rem 0 0;font-size:2.4rem;line-height:1}
 .speed{display:inline-flex;border:1px solid var(--line);height:2.75rem;margin-left:auto}
 .speed button{padding:0 .65rem;min-width:2.5rem;height:100%;font-size:11px;font-weight:700;color:var(--muted)}
 .speed button.on{background:var(--gold);color:var(--ink)}
-.chapters{display:grid;gap:1px;background:var(--line);border-top:1px solid var(--line)}
-@media(min-width:800px){.chapters{grid-template-columns:repeat(5,1fr)}}
+.chapters{display:grid;gap:1px;background:var(--line);border-top:1px solid var(--line);min-height:21rem}
+@media(min-width:800px){.chapters{grid-template-columns:repeat(5,1fr);min-height:5.8rem}}
 .chap{display:flex;gap:.75rem;align-items:flex-start;padding:.9rem 1rem;background:#0a0908;text-align:left;width:100%}
 @media(min-width:800px){.chap{flex-direction:column;gap:.3rem;min-height:5.75rem}}
 .chap strong{display:block;font-size:.88rem}
@@ -159,7 +159,7 @@ footer{border-top:1px solid var(--line);padding:2rem 0;font-size:.875rem;color:v
             <input data-scrub type="range" min="0" max="1000" value="0" step="1" aria-label="Chronologie"/>
           </div>
           <div class="player-row">
-            <button type="button" class="icon-btn" data-play aria-label="Lecture"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></button>
+            <button type="button" class="icon-btn" data-play data-play-label="Lecture" data-pause-label="Pause" aria-label="Lecture"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></button>
             <span class="time-read"><span data-current>0:00</span> / <span data-duration>7:35</span></span>
             <button type="button" class="icon-btn" data-fs aria-label="Plein écran"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg></button>
             <div class="speed" data-speed role="group" aria-label="Vitesse">
@@ -193,7 +193,7 @@ footer{border-top:1px solid var(--line);padding:2rem 0;font-size:.875rem;color:v
 </main>
 <footer><div class="wrap ft">
   <div>© 2026 ROBINSPECT Systems — Intégrateur · <span style="white-space:nowrap">Orlando, Floride, États-Unis · Europe</span></div>
-  <div class="ft-links"><a href="/fr/plateforme/">Plateforme</a> · <a href="/fr/a-propos/">À propos</a> · <a href="/fr/watch/">Démo</a> · <a href="/fr/try/">Simulateur</a> · <a href="/fr/faq/">FAQ</a> · <a href="/fr/contact/">Contact</a> · <a href="/fr/rdv/">Nous rencontrer</a> · <a href="https://www.linkedin.com/company/robinspect/">LinkedIn</a><br/>Cas d’usage · <a href="/fr/soudure/">Soudure</a> · <a href="/fr/aero/">Géométrie courbe</a> · <a href="/fr/contraint/">Milieu contraint</a></div>
+  <div class="ft-links"><a href="/fr/plateforme/">Plateforme</a> · <a href="/fr/a-propos/">À propos</a> · <a href="/fr/watch/">Démo</a> · <a href="/fr/try/">Simulateur</a> · <a href="/fr/simut/">simUT</a> · <a href="/fr/faq/">FAQ</a> · <a href="/fr/contact/">Contact</a> · <a href="/fr/rdv/">Nous rencontrer</a> · <a href="https://www.linkedin.com/company/robinspect/">LinkedIn</a><br/>Cas d’usage · <a href="/fr/soudure/">Soudure</a> · <a href="/fr/aero/">Géométrie courbe</a> · <a href="/fr/contraint/">Milieu contraint</a></div>
 </div></footer>
 <script>(function(){var b=document.getElementById('menuBtn'),m=document.getElementById('mobile'),h=document.getElementById('topbar');if(!b||!m)return;function set(o){m.classList.toggle('open',o);if(h)h.classList.toggle('open',o);b.setAttribute('aria-expanded',o?'true':'false');}b.addEventListener('click',function(){set(!m.classList.contains('open'));});document.addEventListener('keydown',function(e){if((e.key==='Escape'||e.key==='Esc')&&m.classList.contains('open')){set(false);b.focus();}});})();</script>
 <script src="/player.js"></script>

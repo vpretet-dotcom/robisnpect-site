@@ -144,10 +144,12 @@
   padding:.55rem .75rem;
   background:#0a0908;
   color:var(--fg);
-  border:1px solid var(--line);
+  border:1px solid var(--dim);
   font:inherit;
   font-size:.95rem;
 }
+.form select:required:invalid{color:var(--muted)}
+.form select option{color:var(--fg);background:#0a0908}
 .form input:focus,
 .form select:focus{
   outline:none;
