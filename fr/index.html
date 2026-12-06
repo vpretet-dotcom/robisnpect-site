@@ -296,7 +296,7 @@ html.boot,html.boot body{overflow:hidden;background:#050505}
 <section class="hero" id="hero">
   <div class="hero-media">
     <video data-ambient muted loop playsinline preload="none" poster="/media/hero-cinema-1280.webp">
-      <source src="https://robinspect-systems.com/media/hero-bg.mp4" type="video/mp4"/>
+      <source src="https://robinspect-systems.com/media/hero-bg.mp4" data-mobile="/media/hero-bg-mobile.mp4" type="video/mp4"/>
     </video>
   </div>
   <div class="hero-shade"></div>
@@ -372,11 +372,13 @@ html.boot,html.boot body{overflow:hidden;background:#050505}
     var reduce=false; try{ reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches; }catch(e){}
     var vids=document.querySelectorAll('[data-ambient]');
     if(reduce){ vids.forEach(function(v){ v.pause(); }); return; }
+    var lite=false; try{ lite=window.matchMedia('(prefers-reduced-data: reduce)').matches||!!(navigator.connection&&navigator.connection.saveData); }catch(e){}
+    if(lite){ return; }
     if('IntersectionObserver' in window){
       var io=new IntersectionObserver(function(ents){
         ents.forEach(function(ent){
           var v=ent.target;
-          if(ent.isIntersecting){ if(v.preload!=='auto'){ v.preload='auto'; v.load(); } v.play().catch(function(){}); }
+          if(ent.isIntersecting){ if(v.preload!=='auto'){ v.preload='auto'; var sm=false; try{ sm=window.matchMedia('(max-width:767px)').matches; }catch(e){} var so=v.querySelector('source[data-mobile]'); if(sm&&so){ so.src=so.getAttribute('data-mobile'); } v.load(); } v.play().catch(function(){}); }
           else { try{ v.pause(); }catch(e){} }
         });
       },{threshold:0.25});
