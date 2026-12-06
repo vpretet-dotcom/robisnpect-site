@@ -182,6 +182,24 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://robinspect-systems.com/meet/"/>
   </url>
   <url>
+    <loc>https://robinspect-systems.com/ut-simulation/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://robinspect-systems.com/ut-simulation/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://robinspect-systems.com/fr/simulation-ut/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://robinspect-systems.com/ut-simulation/"/>
+  </url>
+  <url>
+    <loc>https://robinspect-systems.com/fr/simulation-ut/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.65</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://robinspect-systems.com/ut-simulation/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://robinspect-systems.com/fr/simulation-ut/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://robinspect-systems.com/ut-simulation/"/>
+  </url>
+  <url>
     <loc>https://robinspect-systems.com/try/</loc>
     <lastmod>2026-11-11</lastmod>
     <changefreq>monthly</changefreq>
