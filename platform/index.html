@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>Robotic UT platform &amp; TrajTool | ROBINSPECT Systems</title>
-<meta name="description" content="Robotic contact UT platform: probe path planned from your part's geometry, your robot and UT instrument, encoded acquisition, traceable report."/>
+<title>How robotic contact UT works | ROBINSPECT Systems</title>
+<meta name="description" content="Scan, path, cell, UT acquisition: how ROBINSPECT Systems builds a replayable robotic UT inspection around your part, your robot and your UT instrument."/>
 <meta name="robots" content="index, follow, max-image-preview:large"/>
 <link rel="canonical" href="https://robinspect-systems.com/platform/"/>
 <link rel="alternate" hreflang="en" href="https://robinspect-systems.com/platform/"/>
@@ -13,127 +13,159 @@
 <meta property="og:type" content="article"/>
 <meta property="og:site_name" content="ROBINSPECT Systems"/>
 <meta property="og:locale" content="en_US"/>
+<meta property="og:locale:alternate" content="fr_FR"/>
 <meta property="og:url" content="https://robinspect-systems.com/platform/"/>
-<meta property="og:title" content="Robotic UT platform &amp; TrajTool | ROBINSPECT Systems"/>
-<meta property="og:description" content="Multi-brand robotic NDT platform: path planning, contact UT on the filmed demo, PAUT and TFM demonstrated on real hardware, and a software layer for inspection-data traceability."/>
+<meta property="og:title" content="How robotic contact UT works | ROBINSPECT Systems"/>
+<meta property="og:description" content="Scan, path, cell, UT acquisition: how ROBINSPECT Systems builds a replayable robotic UT inspection around your part, your robot and your UT instrument."/>
 <meta property="og:image" content="https://robinspect-systems.com/og-image.jpg"/>
 <meta property="og:image:width" content="1200"/>
 <meta property="og:image:height" content="630"/>
 <meta name="twitter:card" content="summary_large_image"/>
-<meta name="twitter:title" content="Robotic UT platform &amp; TrajTool | ROBINSPECT Systems"/>
-<meta name="twitter:description" content="Multi-brand robotic NDT platform: path planning, contact UT on the filmed demo, PAUT and TFM demonstrated on real hardware, and a software layer for inspection-data traceability."/>
+<meta name="twitter:title" content="How robotic contact UT works | ROBINSPECT Systems"/>
+<meta name="twitter:description" content="Scan, path, cell, UT acquisition: how ROBINSPECT Systems builds a replayable robotic UT inspection around your part, your robot and your UT instrument."/>
 <meta name="twitter:image" content="https://robinspect-systems.com/og-image.jpg"/>
 <link rel="icon" href="/favicon.ico" sizes="any"/>
 <link rel="icon" type="image/svg+xml" href="/favicon.svg"/>
 <link rel="apple-touch-icon" href="/apple-touch-icon.png"/>
-<link rel="preload" href="/fonts/barlow-condensed-latin-b57619.woff2" as="font" type="font/woff2" crossorigin/>
 <link rel="preload" href="/fonts/manrope-latin-66cfc0.woff2" as="font" type="font/woff2" crossorigin/>
-<link rel="stylesheet" href="/fonts/fonts.css?v=20261110b"/>
-<link rel="stylesheet" href="/inner.css?v=20261205a"/>
-
+<link rel="stylesheet" href="/assets/rx-tokens.css?v=20261211"/>
+<link rel="stylesheet" href="/assets/rx-components.css?v=20261211"/>
+<link rel="stylesheet" href="/assets/rx-pages.css?v=20261211"/>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://robinspect-systems.com/"},{"@type":"ListItem","position":2,"name":"Platform","item":"https://robinspect-systems.com/platform/"}]}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","@id":"https://robinspect-systems.com/#organization","name":"ROBINSPECT Systems","legalName":"ROBINSPECT SYSTEMS, LLC","alternateName":"ROBINSPECT","url":"https://robinspect-systems.com","logo":"https://robinspect-systems.com/media/fond-noir.webp","image":"https://robinspect-systems.com/og-image.jpg","description":"Robotic NDT integrator for contact ultrasonic testing: ROBINSPECT Systems integrates multi-brand 6-axis cells, contact UT on the filmed lab demo, PAUT and TFM demonstrated on real hardware. Based in Orlando, Florida, USA, also active in Europe.","email":"vpretet@robinspect-systems.com","foundingDate":"2026","areaServed":["Europe","United States"],"address":{"@type":"PostalAddress","streetAddress":"255 S. Orange Avenue, Suite 104, #1039","addressLocality":"Orlando","addressRegion":"FL","postalCode":"32801","addressCountry":"US"},"founder":{"@type":"Person","name":"Vincent Pretet","jobTitle":"Founder & CEO","email":"vpretet@robinspect-systems.com"},"sameAs":["https://www.linkedin.com/company/robinspect/"],"knowsAbout":["Non-destructive testing","Robotic NDT","Ultrasonic testing","PAUT","TFM","Phased array ultrasonic testing","Total focusing method","6-axis robotics","CND robotisé"]}</script>
 </head>
 <body>
-<header>
-  <div class="wrap hbar">
-    <a class="brand" href="/"><img src="/media/logo-96.webp" alt="" width="32" height="32"/><span class="font-display">ROBINSPECT</span></a>
-    <nav class="desk" aria-label="Primary"><a href="/platform/" class="on">Platform</a><a href="/about/">About</a><a href="/watch/">Watch</a><a href="/try/">Try</a><a href="/simut/">simUT</a><a href="/faq/">FAQ</a><a href="/contact/">Contact</a><a href="/meet/">Meet us</a></nav>
-    <div class="actions">
-      <div class="lang" role="group">
-              <a href="./" class="on" hreflang="en">EN</a>
-              <a href="../fr/plateforme/" hreflang="fr">FR</a>
-            </div>
-      <a class="btn desk-cta" href="https://calendly.com/vpretet-robinspect-systems/30min?utm_source=robinspect-systems.com&amp;utm_medium=site&amp;utm_campaign=header&amp;utm_content=en" target="_blank" rel="noopener nofollow" aria-label="Book a 30-min call (opens in a new tab)">Book a 30-min call</a>
-      <button class="menu-btn" id="menuBtn" type="button" aria-label="Menu" aria-expanded="false" aria-controls="mobile">☰</button>
+<a class="sr" href="#main">Skip to content</a>
+<header class="hdr" id="hdr">
+  <div class="hdr-in">
+    <a class="brand" href="/" aria-label="ROBINSPECT Systems, home"><img src="/media/logo-96.webp" alt="" width="26" height="26"/>ROBINSPECT</a>
+    <nav class="nav" aria-label="Primary">
+      <button type="button" aria-expanded="false" aria-controls="mega" data-menu="domains">Domains</button>
+      <button type="button" aria-expanded="false" aria-controls="mega" data-menu="products">Products</button>
+      <a href="/platform/">How it works</a>
+      <a href="/ut-simulation/">UT simulation</a>
+      <button type="button" aria-expanded="false" aria-controls="mega" data-menu="company">Company</button>
+    </nav>
+    <div class="hdr-r">
+      <div class="lang" role="group" aria-label="Language"><a class="on" aria-current="true" href="/platform/" hreflang="en" lang="en">EN</a><a href="/fr/plateforme/" hreflang="fr" lang="fr">FR</a></div>
+      <a class="btn gold" href="https://calendly.com/vpretet-robinspect-systems/30min?utm_source=robinspect-systems.com&amp;utm_medium=site&amp;utm_campaign=header&amp;utm_content=en" target="_blank" rel="noopener nofollow" aria-label="Book a 30-min call (opens in a new tab)">Book a 30-min call</a>
+      <button type="button" class="burger" aria-label="Menu" aria-expanded="false" aria-controls="mnav"><i></i><i></i></button>
     </div>
   </div>
-  <div class="mobile wrap" id="mobile"><a href="/platform/" class="on">Platform</a><a href="/about/">About</a><a href="/watch/">Watch</a><a href="/try/">Try</a><a href="/simut/">simUT</a><a href="/faq/">FAQ</a><a href="/contact/">Contact</a><a href="/meet/">Meet us</a><a class="btn" style="margin-top:.5rem" href="https://calendly.com/vpretet-robinspect-systems/30min?utm_source=robinspect-systems.com&amp;utm_medium=site&amp;utm_campaign=menu&amp;utm_content=en" target="_blank" rel="noopener nofollow" aria-label="Book a 30-min call (opens in a new tab)">Book a 30-min call</a></div>
+  <div class="mega" id="mega">
+    <div class="mega-in">
+      <div class="mega-p" data-p="domains">
+        <div class="desc"><span class="lbl">Domains</span><p>One robotic contact-UT cell, applied where hand scanning struggles: long weld seams, curved parts, constrained sites, defence manufacturing.</p></div>
+        <div class="list"><span class="lbl dim">Where we work</span><a class="plus" href="/weld/">Welds</a><a class="plus" href="/aerospace/">Aerospace</a><a class="plus" href="/energy/">Energy</a><a class="plus" href="/defence/">Defence</a></div>
+        <a class="feat" href="/weld/"><img src="/media/challenge-cinema-800.webp" alt="" loading="lazy" width="800" height="450"/><span class="lbl">Welds</span></a>
+      </div>
+      <div class="mega-p" data-p="products">
+        <div class="desc"><span class="lbl">Products</span><p>A lab prototype today: the robotic cell, the path-planning software and the beam simulator, built around the robot and UT instrument you choose.</p></div>
+        <div class="list"><span class="lbl dim">Products</span><a class="plus" href="/cell/">ROBINSPECT Cell</a><a class="plus" href="/trajtool/">TrajTool</a><a class="plus" href="/simut/">simUT <span class="code">beta</span></a><a class="plus" href="/ut-simulation/">UT simulation services</a></div>
+        <a class="feat" href="/trajtool/"><img src="/media/tt-path-view.webp" alt="" loading="lazy"/><span class="lbl">TrajTool</span></a>
+      </div>
+      <div class="mega-p" data-p="company">
+        <div class="desc"><span class="lbl">ROBINSPECT Systems</span><p>Robotic NDT integrator. Orlando, Florida, USA, and Europe.</p></div>
+        <div class="list"><span class="lbl dim">Company</span><a class="plus" href="/about/">About</a><a class="plus" href="/meet/">Where to meet us</a><a class="plus" href="/watch/">Watch the lab demo</a><a class="plus" href="/faq/">FAQ</a><a class="plus" href="/contact/">Contact</a></div>
+        <a class="feat" href="/watch/"><img src="/media/demo-sept-poster.webp" alt="" loading="lazy"/><span class="lbl">Lab demo</span></a>
+      </div>
+    </div>
+  </div>
 </header>
+<div class="veil" aria-hidden="true"></div>
+<nav class="mnav" id="mnav" aria-label="Mobile">
+  <div class="grp"><span class="lbl dim">Domains</span><a href="/weld/">Welds</a><a href="/aerospace/">Aerospace</a><a href="/energy/">Energy</a><a href="/defence/">Defence</a></div>
+  <div class="grp"><span class="lbl dim">Products</span><a href="/cell/">ROBINSPECT Cell</a><a href="/trajtool/">TrajTool</a><a href="/simut/">simUT beta</a><a href="/ut-simulation/">UT simulation services</a><a href="/platform/">How it works</a></div>
+  <div class="grp"><span class="lbl dim">Company</span><a href="/about/">About</a><a href="/meet/">Where to meet us</a><a href="/watch/">Watch the lab demo</a><a href="/faq/">FAQ</a><a href="/contact/">Contact</a></div>
+  <a class="btn gold" href="https://calendly.com/vpretet-robinspect-systems/30min?utm_source=robinspect-systems.com&amp;utm_medium=site&amp;utm_campaign=menu&amp;utm_content=en" target="_blank" rel="noopener nofollow" aria-label="Book a 30-min call (opens in a new tab)">Book a 30-min call</a>
+  <div class="lang" role="group" aria-label="Language"><a class="on" aria-current="true" href="/platform/" hreflang="en" lang="en">EN</a><a href="/fr/plateforme/" hreflang="fr" lang="fr">FR</a></div>
+</nav>
+<main id="main">
+<section class="paper dhead" data-paper-top aria-labelledby="t-d">
+  <p class="lbl" data-scramble>How it works</p>
+  <h1 id="t-d" class="d1" data-lines style="margin-top:1.5rem;font-size:clamp(3.4rem,6.5vw,5.75rem)">From your part to a PoC report.</h1>
+  <div class="row1">
+    <p class="q code" style="color:#3b3934">INTEGRATOR<br/>VENDOR-AGNOSTIC</p>
+    <p class="ds caps-s" data-fade>We wire path planning, advanced ultrasonics and the robot into one cell, without locking you to a single brand.</p>
+    <div class="links" data-fade><a href="#challenge">The challenge</a><a href="#blocks">Three blocks</a><a href="#steps">Three steps</a><a href="#poc">What a PoC delivers</a><a href="#where">Where we run it</a></div>
+    <svg class="down" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><path d="M12 3v18M5 14l7 7 7-7"/></svg>
+  </div>
+</section>
+<div class="media" data-media style="aspect-ratio:2.4/1"><video data-auto muted loop playsinline preload="none" poster="/media/demo-wide-poster.webp" data-src="/media/demo-wide.mp4" aria-hidden="true" tabindex="-1"></video><!-- P3 : plan à tourner : cellule entière en marche --></div>
 
-<main>
-  <div class="wrap page">
-  <nav class="crumb"><a href="/">Home</a><span>/</span><span>Platform</span></nav>
-  <div class="mono" style="margin-top:1.2rem">Platform · Why + how</div>
-  <h1 class="font-display">A modular robotic<br/>inspection platform.</h1>
-  <p class="lead">Integrator, not a robot OEM. We wire path planning, advanced ultrasonics, and a data layer into one cell — without locking you to a single brand.</p>
+<section id="challenge" class="pslice" aria-labelledby="t-ch">
+  <div class="top"><div class="k"><span class="lbl">The challenge</span><span class="code">[MANUAL UT]</span></div>
+  <div class="b"><h2 id="t-ch" class="h2" data-lines>Too manual. Too variable. Too hard to scale.</h2><p class="muted" data-fade>On complex geometries, inspection quality still depends on the operator’s hand technique. Probe orientation and coupling are hard to repeat, documentation is slow and often disconnected from the actual data, and many critical inspections happen where people should not linger.</p><ul class="lst"><li data-fade>Operator dependency</li><li data-fade>Cost and inspection time</li><li data-fade>Traceability and audit</li><li data-fade>Safety and access</li></ul></div></div>
+  <div class="media ratio-wide" data-media><img src="/media/challenge-cinema-1200.webp" alt="" loading="lazy" decoding="async"/><!-- P4 : plan à tourner : mains gantées avec une sonde manuelle --></div>
+</section>
+
+<section id="blocks" class="pslice" aria-labelledby="t-bl">
+  <div class="top"><div class="k"><span class="lbl">Our approach</span><span class="code">[SCAN → PATH → ROBOT + UT]</span></div>
+  <div class="b"><h2 id="t-bl" class="h2" data-lines>Three blocks, any brand.</h2><p class="muted" data-fade>Integrator, not a robot OEM. We build the inspection around the part with the robot and ultrasonic instrument you already run, or ones we integrate with you.</p></div></div>
+  <div class="chain">
+    <div class="c own" data-fade><span class="lbl" style="color:var(--gold)">01 · Path planning</span><h3 class="h3">TrajTool</h3><p class="small muted">TrajTool plans the probe path from the part geometry, with a stable orientation.</p><a class="ulink small" href="/trajtool/">TrajTool</a></div>
+    <div class="c" data-fade style="--d:120ms"><span class="lbl dim">02 · Robotic UT cell</span><h3 class="h3">ROBINSPECT Cell</h3><p class="small muted">A 6-axis arm and your UT instrument, coupled on the part. Contact UT filmed; PAUT and TFM demonstrated on real hardware.</p><a class="ulink small" href="/cell/">ROBINSPECT Cell</a></div>
+    <div class="c" data-fade style="--d:240ms"><span class="lbl dim">03 · Software and data layer</span><div><span class="chip ex"><i></i>In development</span></div><p class="small muted">Robot–UT sync, reporting and traceability from geometry to report. In development, not available today.</p></div>
+  </div>
+</section>
+<div class="sp-l"></div><section class="wrap" aria-label="Statement"><p class="statement" data-lines>Path planning, robot execution and UT sync are three jobs.</p></section>
+<div class="sp-l"></div>
+<section id="steps" class="paper" style="padding:6rem 0 5rem" aria-labelledby="t-steps">
+  <div class="wrap">
+    <div class="g12" style="margin-bottom:3rem;align-items:end">
+      <div style="grid-column:1/7"><p class="lbl dim" data-scramble>How we work</p><h2 id="t-steps" class="d2" data-lines style="margin-top:1rem">Three steps, on your geometry.</h2></div>
+      <p class="small" style="grid-column:8/13" data-fade>A written PoC report: the path that was run, the UT data and the coverage achieved. A certified NDT inspector still signs off the results.</p>
+    </div>
+    <div class="steps">
+      <article class="step" data-fade><span class="n">01</span><div class="viz"><canvas data-cloud="scan" data-shape="nozzle" aria-hidden="true"></canvas><span class="illus">Illustration</span></div><h3>Send us your part</h3><p>CAD file, 3D scan or photos, plus your access constraints and the inspection you need. The physical part works too.</p></article>
+      <article class="step" data-fade style="--d:120ms"><span class="n">02</span><div class="viz"><canvas data-cloud="path" data-shape="plate" aria-hidden="true"></canvas><span class="illus">Illustration</span></div><h3>We define the cell and the path</h3><p>We plan the probe path on your geometry and choose the setup: in the lab, on your site or in your plant.</p></article>
+      <article class="step" data-fade style="--d:240ms"><span class="n">03</span><div class="viz"><video data-auto muted loop playsinline preload="none" poster="/media/demo-wide-poster.webp" data-src="/media/demo-wide.mp4" aria-hidden="true" tabindex="-1"></video></div><h3>PoC on your part</h3><p>The robot runs the path on your part with encoded UT acquisition. You get a report you can check.</p></article>
+    </div>
+  </div>
+</section>
+
+<section id="poc" class="pslice" aria-labelledby="t-poc">
+  <div class="top"><div class="k"><span class="lbl">What a PoC delivers</span></div>
+  <div class="b"><h2 id="t-poc" class="h2" data-lines>What a PoC delivers</h2><p class="muted" data-fade>A written report on your part: the path that was run, the UT data (A-scan, C-scan) and the coverage achieved, so every point of the scan can be traced back to the part. Scope and timeline are defined on a 30-minute call. A certified NDT inspector still signs off the results.</p></div></div>
+</section>
+
+<section id="where" class="pslice" aria-labelledby="t-wh">
+  <div class="top"><div class="k"><span class="lbl">Where we run it</span></div>
+  <div class="b"><h2 id="t-wh" class="h2" data-lines>Where we run it</h2><p class="muted" data-fade>In the lab, on test coupons. On your site, in expert mode, for welds or areas you would rather not send people into. In your plant, with the robot on a mobile stand or fixed where the parts come to it.</p></div></div>
+</section>
+
+<section id="direction" class="wrap" style="padding-top:7rem" aria-labelledby="t-dir">
+  <div class="g12" style="margin-bottom:2.5rem;align-items:end"><div style="grid-column:1/9"><p class="lbl dim" data-scramble>Direction</p><h2 id="t-dir" class="d2" data-lines style="margin-top:1rem">What we explore next.</h2></div><p class="small muted" style="grid-column:9/13" data-fade>Product ideas explored in early technical exchange, without a calendar.</p></div>
+  <div class="rows">
+<div class="rule"></div>
+<div class="row" data-fade><div class="k"><span class="chip ex"><i></i>Exploration</span></div><p class="t">AI procedure support</p><p class="p muted">Help on procedures, standards and probe or setup choices against a scanned part.</p></div>
+<div class="rule"></div>
+<div class="row" data-fade><div class="k"><span class="chip ex"><i></i>Exploration</span></div><p class="t">Unified motion + UT</p><p class="p muted">Robot motion and ultrasonic acquisition in one operator view.</p></div>
+<div class="rule"></div>
+<div class="row" data-fade><div class="k"><span class="chip ex"><i></i>Exploration</span></div><p class="t">Non-contact and laser</p><p class="p muted">Non-contact paths where contact UT is not the right fit.</p></div>
+<div class="rule"></div>
+<div class="row" data-fade><div class="k"><span class="chip ex"><i></i>Exploration</span></div><p class="t">Constrained-site workflows</p><p class="p muted">Registration, access and cell workflows where setup time decides whether the scan is usable.</p></div>
+<div class="rule"></div>
 </div>
-<section class="sec" id="challenge">
-  <div class="split">
-    <div class="photo">
-      <picture><source type="image/webp" srcset="/media/challenge-cinema-480.webp 480w, /media/challenge-cinema-800.webp 800w, /media/challenge-cinema-1200.webp 1200w" sizes="(min-width:1024px) 50vw, 100vw"/><img fetchpriority="high" src="/media/challenge-cinema.jpg" alt="Manual ultrasonic NDT inspection on a complex welded industrial structure" width="1200" height="1600" decoding="async"/></picture>
-    </div>
-    <div class="pad">
-      <div class="mono">The challenge</div>
-      <h2 class="font-display display">Too manual.<br/>Too variable.<br/>Too hard to scale.</h2>
-      <p class="muted" style="max-width:28rem;margin-top:1.3rem">Why NDT automation is critical on complex geometries: the industry still depends on the operator’s hand technique. Where it bites: <a class="xlink" href="/weld/">robotic weld inspection</a>, <a class="xlink" href="/aerospace/">curved and composite parts</a>, <a class="xlink" href="/energy/">nuclear and constrained sites</a>.</p>
-      <div class="grid2"><div><div class="ico"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><line x1="22" x2="18" y1="12" y2="12"/><line x1="6" x2="2" y1="12" y2="12"/><line x1="12" x2="12" y1="6" y2="2"/><line x1="12" x2="12" y1="22" y2="18"/></svg></div><h3>High operator dependency</h3><p class="muted" style="font-size:.9rem;line-height:1.6">Inspection quality still varies significantly between operators. Complex geometries make consistent probe orientation and coupling extremely difficult to repeat.</p></div><div><div class="ico"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16.5 12"/></svg></div><h3>Cost, time &amp; scalability</h3><p class="muted" style="font-size:.9rem;line-height:1.6">Long inspection cycles, production downtime, and a growing shortage of qualified Level 2/3 experts create bottlenecks for critical assets.</p></div><div><div class="ico"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M14.5 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7.5L14.5 2z"/><polyline points="14 2 14 8 20 8"/><path d="m9 15 2 2 4-4"/></svg></div><h3>Traceability &amp; audit burden</h3><p class="muted" style="font-size:.9rem;line-height:1.6">Manual documentation is slow, error-prone and often disconnected from the actual inspection data and robot path.</p></div><div><div class="ico"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/></svg></div><h3>Safety &amp; access constraints</h3><p class="muted" style="font-size:.9rem;line-height:1.6">Many high-value inspections occur in confined, radiological or hazardous environments where manual execution carries high HSE cost.</p></div></div>
-    </div>
-  </div>
 </section>
-<section class="sec" id="technology">
-  <div class="bgvid">
-    <video class="bgimg" data-ambient muted loop playsinline preload="none" poster="/media/probe-cinema-1024.webp">
-      <source src="/media/probe-bg.mp4" type="video/mp4"/>
-    </video>
-  </div>
-  <div class="veil"></div>
-  <div class="wrap pad rel">
-    <div class="mono">Our approach</div>
-    <h2 class="font-display display" style="max-width:52rem">Three blocks, any brand</h2>
-    <p class="lead">We integrate the best available hardware into coherent inspection workflows — without locking you into a single robot or sensor brand. Integrator, not a robot OEM. Chain: scan → planning → robot program + UT acquisition.</p>
-    <div class="cols3"><div class="card"><div class="ico"><svg xmlns="http://www.w3.org/2000/svg" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M12 8V4H8"/><rect width="16" height="12" x="4" y="8" rx="2"/><path d="M2 14h2"/><path d="M20 14h2"/><path d="M15 13v2"/><path d="M9 13v2"/></svg></div><h3 class="font-display" style="font-size:1.8rem;margin:1.2rem 0 0">Path planning</h3><p class="muted" style="font-size:.9rem;line-height:1.6">TrajTool plans the ultrasonic probe path from the part geometry: where the tool must travel on the surface, with a stable orientation. Direct arm control from TrajTool: in active development; today, the robot program runs in the controller. Linking ultrasonic acquisition to motion is a separate layer in the cell. Path planning, robot execution, and UT sync are three jobs; TrajTool owns the first.</p><div class="gold-xs">Scan → plan → robot program + UT sync. Path planning, arm drive, and UT sync are three separate blocks.</div></div><div class="card"><div class="ico"><svg xmlns="http://www.w3.org/2000/svg" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M2 6c.6.5 1.2 1 2.5 1C7 7 7 5 9.5 5c1.3 0 1.9.5 2.5 1"/><path d="M2 12c.6.5 1.2 1 2.5 1 2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1"/><path d="M2 18c.6.5 1.2 1 2.5 1 2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1"/><path d="M12 6c.6.5 1.2 1 2.5 1 2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1"/><path d="M12 12c.6.5 1.2 1 2.5 1 2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1"/><path d="M12 18c.6.5 1.2 1 2.5 1 2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1"/></svg></div><h3 class="font-display" style="font-size:1.8rem;margin:1.2rem 0 0">Advanced NDT integration</h3><p class="muted" style="font-size:.9rem;line-height:1.6">Contact UT, with coupling held on the filmed demo. Phased array ultrasonic testing (PAUT) and total focusing method (TFM): demonstrated on real hardware. Hardware-agnostic by design.</p><div class="gold-xs">UT · PAUT · TFM</div></div><div class="card"><div class="ico"><svg xmlns="http://www.w3.org/2000/svg" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M20 16V7a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v9m16 0H4m16 0 1.28 2.55a1 1 0 0 1-.9 1.45H3.62a1 1 0 0 1-.9-1.45L4 16"/></svg></div><h3 class="font-display" style="font-size:1.8rem;margin:1.2rem 0 0">Software &amp; data layer</h3><p class="dir-note" style="margin-top:.85rem">In exploration</p><p class="muted" style="font-size:.9rem;line-height:1.6;margin-top:.7rem">Digital inspection workflows, robot–NDT sync, reporting and traceability from geometry to report — explored with partners. In development, not available today. Live path: TrajTool + filmed contact UT cell.</p><div class="gold-xs">Early technical exchange</div></div></div>
-  </div>
+
+<div class="sp-l" data-subnav-end></div>
+<section class="wrap" style="padding:0 var(--m) 6rem" aria-label="Call to action">
+  <div class="cta"><div class="l"><h2 class="d2" data-lines>Talk to us about your part.</h2></div>
+  <div class="r" data-fade><p class="small muted">30 minutes by video: your part, your inspection, what a cell would take.</p><a class="btn gold" href="https://calendly.com/vpretet-robinspect-systems/30min?utm_source=robinspect-systems.com&amp;utm_medium=site&amp;utm_campaign=platform-end&amp;utm_content=en" target="_blank" rel="noopener nofollow" aria-label="Book a 30-min call (opens in a new tab)">Book a 30-min call <span class="ar">→</span></a><a class="ulink small" href="/ut-simulation/">UT simulation services</a></div></div>
 </section>
-<section class="sec" id="how">
-  <div class="wrap pad">
-    <div class="mono">How we work</div>
-    <h2 class="font-display display">From your part to a PoC report.</h2>
-    <p class="lead">Three steps, on your geometry.</p>
-    <div class="cols3"><div class="card"><div class="mono">01</div><h3 class="font-display" style="font-size:1.8rem;margin:1.2rem 0 0">Send us your part</h3><p class="muted" style="font-size:.9rem;line-height:1.6">CAD file, 3D scan or photos, plus your access constraints and the inspection you need. The physical part works too.</p><div class="gold-xs">CAD · scan · photos</div></div><div class="card"><div class="mono">02</div><h3 class="font-display" style="font-size:1.8rem;margin:1.2rem 0 0">We define the cell and the path</h3><p class="muted" style="font-size:.9rem;line-height:1.6">We plan the probe path on your geometry and choose the setup: lab, on your site, or in your plant.</p><div class="gold-xs">Path · setup · scope</div></div><div class="card"><div class="mono">03</div><h3 class="font-display" style="font-size:1.8rem;margin:1.2rem 0 0">PoC on your part</h3><p class="muted" style="font-size:.9rem;line-height:1.6">The robot runs the path on your part with encoded UT acquisition. You get a report you can check.</p><div class="gold-xs">Report · C-scan · traceability</div></div></div>
-    <div class="grid2"><div class="box"><div class="mono">What a PoC delivers</div><p class="muted" style="margin:.7rem 0 0;font-size:.92rem;line-height:1.6">A written report on your part: the path that was run, the UT data (A-scan, C-scan) and the coverage achieved, so every point of the scan can be traced back to the part. Scope and timeline are defined on a 30-minute call. A certified NDT inspector still signs off the results.</p></div><div class="box"><div class="mono">Where we run it</div><p class="muted" style="margin:.7rem 0 0;font-size:.92rem;line-height:1.6">In the lab, on test coupons. On your site, in expert mode, for welds or areas you would rather not send people into. In your plant, with the robot on a mobile stand or fixed where the parts come to it.</p></div></div>
-    <div class="ctas">
-      <a class="btn btn-lg" href="https://calendly.com/vpretet-robinspect-systems/30min?utm_source=robinspect-systems.com&amp;utm_medium=site&amp;utm_campaign=platform-how&amp;utm_content=en" target="_blank" rel="noopener nofollow" aria-label="Book a 30-min call (opens in a new tab)">Book a 30-min call</a>
-      <span style="display:inline-flex;align-items:center;min-height:2.75rem"><a class="xlink" href="/ut-simulation/">UT simulation services</a></span>
-    </div>
-  </div>
-</section>
-<section class="sec" id="direction">
-  <div class="bgvid"><picture><source type="image/webp" srcset="/media/bench-cinema-640.webp 640w, /media/bench-cinema-1024.webp 1024w, /media/bench-cinema-1792.webp 1792w" sizes="100vw"/><img class="bgimg" loading="lazy" src="/media/bench-cinema.jpg" alt="6-axis cobot following a curved test part for robotic ultrasonic inspection" width="1792" height="1008" style="opacity:.2" decoding="async"/></picture></div>
-  <div class="veil"></div>
-  <div class="wrap pad rel">
-    <div class="mono">Direction</div>
-    <p class="dir-note">Early technical exchange</p>
-    <h2 class="font-display display" style="max-width:48rem">An operational system today — then product ideas.</h2>
-    <p class="lead" style="margin-top:1.2rem;max-width:44rem">TrajTool (path layer) plus a contact UT cell is an <strong>operational system today</strong>. The filmed lab on real hardware is proof of that path — not a “coming soon” slide. Below: product ideas we explore with industrial partners, without a calendar.</p>
-    <div class="idea-grid">
-      <div class="idea-card"><div class="mono">Idea</div><h3>AI procedure support</h3><p class="muted" style="font-size:.9rem;line-height:1.6;margin-top:.7rem">Assist on procedures, norms, internal refs, and probe/setup hints against a scanned part.</p><div class="gold-xs">Procedures · norms · refs</div></div>
-      <div class="idea-card"><div class="mono">Idea</div><h3>Unified motion + UT</h3><p class="muted" style="font-size:.9rem;line-height:1.6;margin-top:.7rem">Robot motion and ultrasonic acquisition in one window — one operator view for the cell.</p><div class="gold-xs">Motion + UT · one UI</div></div>
-      <div class="idea-card"><div class="mono">Idea</div><h3>Non-contact / laser</h3><p class="muted" style="font-size:.9rem;line-height:1.6;margin-top:.7rem">Exploration of non-contact and laser paths where contact UT is not the right fit.</p><div class="gold-xs">Early technical exchange</div></div>
-      <div class="idea-card"><div class="mono">Idea</div><h3>Constrained-site paths</h3><p class="muted" style="font-size:.9rem;line-height:1.6;margin-top:.7rem">Registration, access, and cell workflows for sites where setup time decides if the scan is usable.</p><div class="gold-xs">Access · HSE · replay</div></div>
-    </div>
-  </div>
-</section>
-<div class="wrap" style="padding:2.5rem 1.25rem 4rem">
-  <div class="ctas">
-    <a class="btn btn-lg" href="https://calendly.com/vpretet-robinspect-systems/30min?utm_source=robinspect-systems.com&amp;utm_medium=site&amp;utm_campaign=platform-end&amp;utm_content=en" target="_blank" rel="noopener nofollow" aria-label="Book a 30-min call (opens in a new tab)">Book a 30-min call</a>
-    <a class="btn btn-lg btn-ghost" href="/watch/">Watch the lab demo</a>
-  </div>
-  <p class="cta-text" style="margin-top:.85rem;font-size:.85rem;color:var(--muted)"><a class="xlink" href="/contact/#geometry">Send us your part</a></p>
-</div>
+<nav class="subnav" aria-label="On this page"><a href="#challenge">The challenge</a><a href="#blocks">Three blocks</a><a href="#steps">Three steps</a><a href="#poc">What a PoC delivers</a><a href="#where">Where we run it</a></nav>
 </main>
-<footer><div class="wrap ft">
-  <div>© 2026 ROBINSPECT Systems — Integrator · <span style="white-space:nowrap">Orlando, Florida, USA · Europe</span></div>
-  <div class="ft-links"><a href="/platform/">Platform</a> · <a href="/about/">About</a> · <a href="/watch/">Watch</a> · <a href="/try/">Try</a> · <a href="/simut/">simUT</a> · <a href="/faq/">FAQ</a> · <a href="/contact/">Contact</a> · <a href="/meet/">Meet us</a> · <a href="/ut-simulation/">UT simulation</a> · <a href="https://www.linkedin.com/company/robinspect/">LinkedIn</a> · <a href="/legal/">Legal notice</a> · <a href="/privacy/">Privacy</a><br/>Use cases · <a href="/weld/">Weld inspection</a> · <a href="/aerospace/">Curved geometry</a> · <a href="/energy/">Constrained sites</a></div>
-</div></footer>
-<script>
-(function(){var b=document.getElementById('menuBtn'),m=document.getElementById('mobile'),h=document.getElementById('topbar');if(!b||!m)return;function set(o){m.classList.toggle('open',o);if(h)h.classList.toggle('open',o);b.setAttribute('aria-expanded',o?'true':'false');}b.addEventListener('click',function(){set(!m.classList.contains('open'));});document.addEventListener('keydown',function(e){if((e.key==='Escape'||e.key==='Esc')&&m.classList.contains('open')){set(false);b.focus();}});})();
-</script>
-<script>
-(function(){var v=document.querySelector('video[data-ambient]');if(!v)return;var q=function(m){try{return window.matchMedia(m).matches;}catch(e){return false;}};var c=navigator.connection||{};
-if(q('(prefers-reduced-motion: reduce)')||q('(prefers-reduced-data: reduce)')||c.saveData||q('(max-width:767px)'))return;
-if(!('IntersectionObserver' in window))return;
-new IntersectionObserver(function(es){es.forEach(function(e){var x=e.target;if(e.isIntersecting){if(x.preload!=='auto'){x.preload='auto';x.load();}x.play().catch(function(){});}else{try{x.pause();}catch(_){}}});},{threshold:.25}).observe(v);})();
-</script>
-</body>
-</html>
+<footer class="ftr">
+  <div class="cols">
+    <div class="b"><a class="brand" href="/"><img src="/media/logo-96.webp" alt="" width="26" height="26"/>ROBINSPECT</a><p class="small muted" style="margin-top:1rem;max-width:20rem">Robotic NDT integrator for contact UT. Orlando, Florida, USA · Europe.</p></div>
+    <div class="c1"><span class="lbl dim">Domains</span><ul><li><a href="/weld/">Welds</a></li><li><a href="/aerospace/">Aerospace</a></li><li><a href="/energy/">Energy</a></li><li><a href="/defence/">Defence</a></li></ul></div>
+    <div class="c2"><span class="lbl dim">Products</span><ul><li><a href="/cell/">ROBINSPECT Cell</a></li><li><a href="/trajtool/">TrajTool</a></li><li><a href="/simut/">simUT</a></li><li><a href="/ut-simulation/">UT simulation</a></li><li><a href="/platform/">How it works</a></li></ul></div>
+    <div class="c3"><span class="lbl dim">Company</span><ul><li><a href="/about/">About</a></li><li><a href="/meet/">Where to meet us</a></li><li><a href="/watch/">Watch the lab demo</a></li><li><a href="/faq/">FAQ</a></li><li><a href="/contact/">Contact</a></li><li><a href="/try/">Try the idea</a></li></ul></div>
+    <div class="c4"><span class="lbl dim">Talk to us</span><ul><li><a class="ulink" href="https://calendly.com/vpretet-robinspect-systems/30min?utm_source=robinspect-systems.com&amp;utm_medium=site&amp;utm_campaign=footer&amp;utm_content=en" target="_blank" rel="noopener nofollow" aria-label="Book a 30-min call (opens in a new tab)">Book a 30-min call</a></li><li><a href="https://www.linkedin.com/company/robinspect/">LinkedIn</a></li></ul></div>
+  </div>
+  <div class="legal"><div><span>© 2026 ROBINSPECT SYSTEMS, LLC</span> &nbsp; <a href="/legal/">Legal notice</a><a href="/privacy/">Privacy</a></div>
+  <button type="button" class="anim-switch" role="switch" aria-checked="true" aria-label="Animations on or off">Animations <span class="tr"></span><span class="st" data-on="On" data-off="Off">On</span></button></div>
+</footer>
+<script src="/assets/rx.js?v=20261211" defer></script>
+</body></html>

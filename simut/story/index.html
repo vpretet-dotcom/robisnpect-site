@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
 <title>Story: why we built it | simUT by ROBINSPECT Systems</title>
 <meta name="description" content="Why an NDT engineer built simUT, a new ultrasonic beam simulation engine for inspection preparation, and where it goes next: sensitivity maps and more."/>
+<meta name="robots" content="index, follow, max-image-preview:large"/>
 <link rel="canonical" href="https://robinspect-systems.com/simut/story/"/>
 <link rel="alternate" hreflang="en" href="https://robinspect-systems.com/simut/story/"/>
 <link rel="alternate" hreflang="fr" href="https://robinspect-systems.com/fr/simut/histoire/"/>
@@ -24,34 +25,63 @@
 <meta name="twitter:title" content="Story: why we built it | simUT by ROBINSPECT Systems"/>
 <meta name="twitter:description" content="Why an NDT engineer built simUT, a new ultrasonic beam simulation engine for inspection preparation, and where it goes next: sensitivity maps and more."/>
 <meta name="twitter:image" content="https://robinspect-systems.com/simut/media/simut-og-en-1200x630.jpg"/>
-<link rel="icon" href="/simut/favicon.ico" sizes="any"/>
-<link rel="icon" type="image/svg+xml" href="/simut/favicon.svg"/>
-<link rel="apple-touch-icon" href="/simut/apple-touch-icon.png"/>
-<link rel="preload" href="/fonts/barlow-condensed-latin-b57619.woff2" as="font" type="font/woff2" crossorigin/>
+<link rel="icon" href="/favicon.ico" sizes="any"/>
+<link rel="icon" type="image/svg+xml" href="/favicon.svg"/>
+<link rel="apple-touch-icon" href="/apple-touch-icon.png"/>
 <link rel="preload" href="/fonts/manrope-latin-66cfc0.woff2" as="font" type="font/woff2" crossorigin/>
-<link rel="stylesheet" href="/fonts/fonts.css?v=20261110b"/>
-<link rel="stylesheet" href="/inner.css?v=20261205a"/>
-<link rel="stylesheet" href="/simut/site.css"/>
+<link rel="stylesheet" href="/assets/rx-tokens.css?v=20261211"/>
+<link rel="stylesheet" href="/assets/rx-components.css?v=20261211"/>
+<link rel="stylesheet" href="/assets/rx-pages.css?v=20261211"/>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","@id":"https://robinspect-systems.com/#organization","name":"ROBINSPECT Systems","legalName":"ROBINSPECT SYSTEMS, LLC","alternateName":"ROBINSPECT","url":"https://robinspect-systems.com","logo":"https://robinspect-systems.com/media/fond-noir.webp","image":"https://robinspect-systems.com/og-image.jpg","description":"Robotic NDT integrator for contact ultrasonic testing: ROBINSPECT Systems integrates multi-brand 6-axis cells, contact UT on the filmed lab demo, PAUT and TFM demonstrated on real hardware. Based in Orlando, Florida, USA, also active in Europe.","email":"vpretet@robinspect-systems.com","foundingDate":"2026","areaServed":["Europe","United States"],"address":{"@type":"PostalAddress","streetAddress":"255 S. Orange Avenue, Suite 104, #1039","addressLocality":"Orlando","addressRegion":"FL","postalCode":"32801","addressCountry":"US"},"founder":{"@type":"Person","name":"Vincent Pretet","jobTitle":"Founder & CEO","email":"vpretet@robinspect-systems.com"},"sameAs":["https://www.linkedin.com/company/robinspect/"],"knowsAbout":["Non-destructive testing","Robotic NDT","Ultrasonic testing","PAUT","TFM","Phased array ultrasonic testing","Total focusing method","6-axis robotics","CND robotisé"]}</script>
 <script type="application/ld+json" data-crumbs>{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "simUT", "item": "https://robinspect-systems.com/simut/"}, {"@type": "ListItem", "position": 2, "name": "Story", "item": "https://robinspect-systems.com/simut/story/"}]}</script>
 </head>
 <body>
-<header>
-  <div class="wrap hbar">
-    <div class="brand-pair"><a class="brand" href="/" aria-label="ROBINSPECT Systems"><img src="/media/logo-96.webp" alt="" width="32" height="32"/><span class="font-display">ROBINSPECT</span></a><span class="brand-sep" aria-hidden="true">/</span><a class="brand brand-sub" href="/simut/">simUT</a></div>
-    <nav class="desk" aria-label="Primary"><a href="/simut/beam-field-computation/">Field computation</a><a href="/simut/roadmap/">Roadmap</a><a href="/simut/faq/">FAQ</a><a href="/simut/story/" class="on">Story</a></nav>
-    <div class="actions">
-      <div class="lang" role="group" aria-label="Language">
-        <a href="/simut/story/" class="on" hreflang="en">EN</a>
-        <a href="/fr/simut/histoire/" hreflang="fr">FR</a>
-      </div>
-      <a class="btn nav-cta" href="/simut/beta/"><span class="cta-short">Beta</span><span class="cta-full">Join the beta</span></a>
-      <button class="menu-btn" id="menuBtn" type="button" aria-label="Menu" aria-expanded="false" aria-controls="mobile">☰</button>
+<a class="sr" href="#main">Skip to content</a>
+<header class="hdr" id="hdr">
+  <div class="hdr-in">
+    <a class="brand" href="/" aria-label="ROBINSPECT Systems, home"><img src="/media/logo-96.webp" alt="" width="26" height="26"/>ROBINSPECT</a>
+    <nav class="nav" aria-label="Primary">
+      <button type="button" aria-expanded="false" aria-controls="mega" data-menu="domains">Domains</button>
+      <button type="button" aria-expanded="false" aria-controls="mega" data-menu="products">Products</button>
+      <a href="/platform/">How it works</a>
+      <a href="/ut-simulation/">UT simulation</a>
+      <button type="button" aria-expanded="false" aria-controls="mega" data-menu="company">Company</button>
+    </nav>
+    <div class="hdr-r">
+      <div class="lang" role="group" aria-label="Language"><a class="on" aria-current="true" href="/simut/story/" hreflang="en" lang="en">EN</a><a href="/fr/simut/histoire/" hreflang="fr" lang="fr">FR</a></div>
+      <a class="btn gold" href="https://calendly.com/vpretet-robinspect-systems/30min?utm_source=robinspect-systems.com&amp;utm_medium=site&amp;utm_campaign=header&amp;utm_content=en" target="_blank" rel="noopener nofollow" aria-label="Book a 30-min call (opens in a new tab)">Book a 30-min call</a>
+      <button type="button" class="burger" aria-label="Menu" aria-expanded="false" aria-controls="mnav"><i></i><i></i></button>
     </div>
   </div>
-  <div class="mobile wrap" id="mobile"><a href="/simut/beam-field-computation/">Field computation</a><a href="/simut/roadmap/">Roadmap</a><a href="/simut/faq/">FAQ</a><a href="/simut/story/" class="on">Story</a><a href="/">← Back to ROBINSPECT Systems</a><a class="btn" style="margin-top:.5rem;align-self:flex-start" href="/simut/beta/">Join the beta</a></div>
+  <div class="mega" id="mega">
+    <div class="mega-in">
+      <div class="mega-p" data-p="domains">
+        <div class="desc"><span class="lbl">Domains</span><p>One robotic contact-UT cell, applied where hand scanning struggles: long weld seams, curved parts, constrained sites, defence manufacturing.</p></div>
+        <div class="list"><span class="lbl dim">Where we work</span><a class="plus" href="/weld/">Welds</a><a class="plus" href="/aerospace/">Aerospace</a><a class="plus" href="/energy/">Energy</a><a class="plus" href="/defence/">Defence</a></div>
+        <a class="feat" href="/weld/"><img src="/media/challenge-cinema-800.webp" alt="" loading="lazy" width="800" height="450"/><span class="lbl">Welds</span></a>
+      </div>
+      <div class="mega-p" data-p="products">
+        <div class="desc"><span class="lbl">Products</span><p>A lab prototype today: the robotic cell, the path-planning software and the beam simulator, built around the robot and UT instrument you choose.</p></div>
+        <div class="list"><span class="lbl dim">Products</span><a class="plus" href="/cell/">ROBINSPECT Cell</a><a class="plus" href="/trajtool/">TrajTool</a><a class="plus" href="/simut/">simUT <span class="code">beta</span></a><a class="plus" href="/ut-simulation/">UT simulation services</a></div>
+        <a class="feat" href="/trajtool/"><img src="/media/tt-path-view.webp" alt="" loading="lazy"/><span class="lbl">TrajTool</span></a>
+      </div>
+      <div class="mega-p" data-p="company">
+        <div class="desc"><span class="lbl">ROBINSPECT Systems</span><p>Robotic NDT integrator. Orlando, Florida, USA, and Europe.</p></div>
+        <div class="list"><span class="lbl dim">Company</span><a class="plus" href="/about/">About</a><a class="plus" href="/meet/">Where to meet us</a><a class="plus" href="/watch/">Watch the lab demo</a><a class="plus" href="/faq/">FAQ</a><a class="plus" href="/contact/">Contact</a></div>
+        <a class="feat" href="/watch/"><img src="/media/demo-sept-poster.webp" alt="" loading="lazy"/><span class="lbl">Lab demo</span></a>
+      </div>
+    </div>
+  </div>
 </header>
-<main>
+<div class="veil" aria-hidden="true"></div>
+<nav class="mnav" id="mnav" aria-label="Mobile">
+  <div class="grp"><span class="lbl dim">Domains</span><a href="/weld/">Welds</a><a href="/aerospace/">Aerospace</a><a href="/energy/">Energy</a><a href="/defence/">Defence</a></div>
+  <div class="grp"><span class="lbl dim">Products</span><a href="/cell/">ROBINSPECT Cell</a><a href="/trajtool/">TrajTool</a><a href="/simut/">simUT beta</a><a href="/ut-simulation/">UT simulation services</a><a href="/platform/">How it works</a></div>
+  <div class="grp"><span class="lbl dim">Company</span><a href="/about/">About</a><a href="/meet/">Where to meet us</a><a href="/watch/">Watch the lab demo</a><a href="/faq/">FAQ</a><a href="/contact/">Contact</a></div>
+  <a class="btn gold" href="https://calendly.com/vpretet-robinspect-systems/30min?utm_source=robinspect-systems.com&amp;utm_medium=site&amp;utm_campaign=menu&amp;utm_content=en" target="_blank" rel="noopener nofollow" aria-label="Book a 30-min call (opens in a new tab)">Book a 30-min call</a>
+  <div class="lang" role="group" aria-label="Language"><a class="on" aria-current="true" href="/simut/story/" hreflang="en" lang="en">EN</a><a href="/fr/simut/histoire/" hreflang="fr" lang="fr">FR</a></div>
+</nav>
+<main id="main" class="lg">
   <div class="wrap page">
     <nav class="crumb"><a href="/simut/">simUT</a><span>/</span><span>Story</span></nav>
     <div class="mono" style="margin-top:1.2rem">Story &amp; direction</div>
@@ -93,16 +123,23 @@
     </div>
 
     <div class="ctas">
-      <a class="btn btn-lg" href="/simut/beta/">Join the beta</a>
-      <a class="btn btn-lg btn-ghost" href="/simut/roadmap/">See the roadmap</a>
+      <a class="btn gold" href="/simut/beta/">Join the beta</a>
+      <a class="btn" href="/simut/roadmap/">See the roadmap</a>
     </div>
     <p class="muted" style="margin-top:1rem;font-size:.9rem">Field computation is in beta. Try it on your own cases and tell us what you need next.</p>
   </div>
-</main>
-<footer><div class="wrap ft">
-  <div>© 2026 ROBINSPECT Systems — Integrator · <span style="white-space:nowrap">Orlando, Florida, USA · Europe</span></div>
-  <div class="ft-links"><a href="/platform/">Platform</a> · <a href="/about/">About</a> · <a href="/watch/">Watch</a> · <a href="/try/">Try</a> · <a href="/faq/">FAQ</a> · <a href="/contact/">Contact</a> · <a href="/meet/">Meet us</a> · <a href="/ut-simulation/">UT simulation</a> · <a href="https://www.linkedin.com/company/robinspect/">LinkedIn</a> · <a href="/legal/">Legal notice</a> · <a href="/privacy/">Privacy</a><br/>Use cases · <a href="/weld/">Weld inspection</a> · <a href="/aerospace/">Curved geometry</a> · <a href="/energy/">Constrained sites</a><br/><a href="/simut/">simUT</a> · <a href="/simut/beam-field-computation/">Field computation</a> · <a href="/simut/roadmap/">Roadmap</a> · <a href="/simut/faq/">FAQ</a> · <a href="/simut/story/">Story</a> · <a href="/simut/beta/">Join the beta</a></div>
-</div></footer>
+<nav class="subnav on" aria-label="simUT pages"><a href="/simut/">Overview</a><a href="/simut/beam-field-computation/">Field computation</a><a class="on" aria-current="page" href="/simut/story/">Story</a><a href="/simut/faq/">FAQ</a><a href="/simut/roadmap/">Roadmap</a><a href="/simut/beta/">Beta</a></nav></main>
+<footer class="ftr">
+  <div class="cols">
+    <div class="b"><a class="brand" href="/"><img src="/media/logo-96.webp" alt="" width="26" height="26"/>ROBINSPECT</a><p class="small muted" style="margin-top:1rem;max-width:20rem">Robotic NDT integrator for contact UT. Orlando, Florida, USA · Europe.</p></div>
+    <div class="c1"><span class="lbl dim">Domains</span><ul><li><a href="/weld/">Welds</a></li><li><a href="/aerospace/">Aerospace</a></li><li><a href="/energy/">Energy</a></li><li><a href="/defence/">Defence</a></li></ul></div>
+    <div class="c2"><span class="lbl dim">Products</span><ul><li><a href="/cell/">ROBINSPECT Cell</a></li><li><a href="/trajtool/">TrajTool</a></li><li><a href="/simut/">simUT</a></li><li><a href="/ut-simulation/">UT simulation</a></li><li><a href="/platform/">How it works</a></li></ul></div>
+    <div class="c3"><span class="lbl dim">Company</span><ul><li><a href="/about/">About</a></li><li><a href="/meet/">Where to meet us</a></li><li><a href="/watch/">Watch the lab demo</a></li><li><a href="/faq/">FAQ</a></li><li><a href="/contact/">Contact</a></li><li><a href="/try/">Try the idea</a></li></ul></div>
+    <div class="c4"><span class="lbl dim">Talk to us</span><ul><li><a class="ulink" href="https://calendly.com/vpretet-robinspect-systems/30min?utm_source=robinspect-systems.com&amp;utm_medium=site&amp;utm_campaign=footer&amp;utm_content=en" target="_blank" rel="noopener nofollow" aria-label="Book a 30-min call (opens in a new tab)">Book a 30-min call</a></li><li><a href="https://www.linkedin.com/company/robinspect/">LinkedIn</a></li></ul></div>
+  </div>
+  <div class="legal"><div><span>© 2026 ROBINSPECT SYSTEMS, LLC</span> &nbsp; <a href="/legal/">Legal notice</a><a href="/privacy/">Privacy</a></div>
+  <button type="button" class="anim-switch" role="switch" aria-checked="true" aria-label="Animations on or off">Animations <span class="tr"></span><span class="st" data-on="On" data-off="Off">On</span></button></div>
+</footer>
 <div class="lb" id="lightbox" role="dialog" aria-modal="true" aria-hidden="true" aria-label="Close image">
   <button class="lb-close" type="button" data-lb-close aria-label="Close image">×</button>
   <div>
@@ -110,7 +147,6 @@
     <p class="lb-cap" data-lb-cap></p>
   </div>
 </div>
-
 <script src="/simut/js/site.js"></script>
-</body>
-</html>
+<script src="/assets/rx.js?v=20261211" defer></script>
+</body></html>
