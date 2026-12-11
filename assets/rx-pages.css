@@ -142,3 +142,8 @@ body.lb-on{overflow:hidden}
 .lst li{padding:.9rem 0;border-top:1px solid var(--line);font-size:1.0625rem}
 .lst li:last-child{border-bottom:1px solid var(--line)}
 .paper .lst li{border-color:var(--line-p)}
+/* Relecture Chloé 11/12 : illustration nuage de points des domaines, texture P10 sous les phrases-manifestes */
+.cloudbox{position:relative;aspect-ratio:21/9;margin-top:3.5rem;background:radial-gradient(ellipse at 50% 58%,#16130d 0%,#080807 68%);border:1px solid var(--line)}
+.cloudbox>canvas{position:absolute;inset:0;width:100%;height:100%;cursor:grab;touch-action:pan-y}
+@media(max-width:767px){.cloudbox{aspect-ratio:4/3;margin-top:2.5rem}}
+.stmt-tex{background:linear-gradient(rgba(5,5,5,.8),rgba(5,5,5,.9)),url(/media/gen/p10-1600.webp) center/cover;padding-block:clamp(3.5rem,7vw,6.5rem)}

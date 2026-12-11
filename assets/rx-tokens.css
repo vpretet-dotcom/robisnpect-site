@@ -149,7 +149,7 @@
 
 :root{
   --ink:#050505; --ink-2:#070707; --paper:#f4f1ea; --gold:#e8c547; --gold-hot:#f3d56a;
-  --muted:#9a958a; --dim:#7d786d; --dim-p:#5c574d; --line:#24211c; --line-p:rgba(5,5,5,.14);
+  --muted:#9a958a; --dim:#7d786d; --dim-p:#4a463e; --line:#24211c; --line-p:rgba(5,5,5,.14);
   --expo:cubic-bezier(.19,1,.22,1); --cubic:cubic-bezier(.215,.61,.355,1);
   --m:2rem; --gx:1.125rem; --hdr:4.5rem;
   --f-sans:"Manrope","Manrope Fallback",system-ui,sans-serif; --f-cond:"Barlow Condensed","Barlow Fallback","Arial Narrow",sans-serif; --f-mono:"IBM Plex Mono",ui-monospace,monospace;
