@@ -28,9 +28,9 @@
 <link rel="icon" type="image/svg+xml" href="/favicon.svg"/>
 <link rel="apple-touch-icon" href="/apple-touch-icon.png"/>
 <link rel="preload" href="/fonts/manrope-latin-66cfc0.woff2" as="font" type="font/woff2" crossorigin/>
-<link rel="stylesheet" href="/assets/rx-tokens.css?v=20261211"/>
-<link rel="stylesheet" href="/assets/rx-components.css?v=20261211"/>
-<link rel="stylesheet" href="/assets/rx-pages.css?v=20261211"/>
+<link rel="stylesheet" href="/assets/rx-tokens.css?v=20261211b"/>
+<link rel="stylesheet" href="/assets/rx-components.css?v=20261211b"/>
+<link rel="stylesheet" href="/assets/rx-pages.css?v=20261211b"/>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://robinspect-systems.com/"},{"@type":"ListItem","position":2,"name":"Constrained sites","item":"https://robinspect-systems.com/energy/"}]}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","@id":"https://robinspect-systems.com/#organization","name":"ROBINSPECT Systems","legalName":"ROBINSPECT SYSTEMS, LLC","alternateName":"ROBINSPECT","url":"https://robinspect-systems.com","logo":"https://robinspect-systems.com/media/fond-noir.webp","image":"https://robinspect-systems.com/og-image.jpg","description":"Robotic NDT integrator for contact ultrasonic testing: ROBINSPECT Systems integrates multi-brand 6-axis cells, contact UT on the filmed lab demo, PAUT and TFM demonstrated on real hardware. Based in Orlando, Florida, USA, also active in Europe.","email":"vpretet@robinspect-systems.com","foundingDate":"2026","areaServed":["Europe","United States"],"address":{"@type":"PostalAddress","streetAddress":"255 S. Orange Avenue, Suite 104, #1039","addressLocality":"Orlando","addressRegion":"FL","postalCode":"32801","addressCountry":"US"},"founder":{"@type":"Person","name":"Vincent Pretet","jobTitle":"Founder & CEO","email":"vpretet@robinspect-systems.com"},"sameAs":["https://www.linkedin.com/company/robinspect/"],"knowsAbout":["Non-destructive testing","Robotic NDT","Ultrasonic testing","PAUT","TFM","Phased array ultrasonic testing","Total focusing method","6-axis robotics","CND robotisé"]}</script>
 </head>
@@ -57,7 +57,7 @@
       <div class="mega-p" data-p="domains">
         <div class="desc"><span class="lbl">Domains</span><p>One robotic contact-UT cell, applied where hand scanning struggles: long weld seams, curved parts, constrained sites, defence manufacturing.</p></div>
         <div class="list"><span class="lbl dim">Where we work</span><a class="plus" href="/weld/">Welds</a><a class="plus" href="/aerospace/">Aerospace</a><a class="plus" href="/energy/">Energy</a><a class="plus" href="/defence/">Defence</a></div>
-        <a class="feat" href="/weld/"><img src="/media/challenge-cinema-800.webp" alt="" loading="lazy" width="800" height="450"/><span class="lbl">Welds</span></a>
+        <a class="feat" href="/weld/"><img src="/media/gen/p2-poster-800.webp" alt="" loading="lazy" width="800" height="450"/><span class="lbl">Welds</span></a>
       </div>
       <div class="mega-p" data-p="products">
         <div class="desc"><span class="lbl">Products</span><p>A lab prototype today: the robotic cell, the path-planning software and the beam simulator, built around the robot and UT instrument you choose.</p></div>
@@ -91,7 +91,7 @@
     <svg class="down" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><path d="M12 3v18M5 14l7 7 7-7"/></svg>
   </div>
 </section>
-<div class="media" data-media style="aspect-ratio:2.4/1"><img src="/media/energy-cinema-1792.webp" alt="" style="object-position:50% 45%"/><!-- P7 : plan à tourner : piquage ou tube épais, lumière froide --></div>
+<div class="media" data-media style="aspect-ratio:2.4/1"><img src="/media/gen/p7-1600.webp" srcset="/media/gen/p7-800.webp 800w, /media/gen/p7-1600.webp 1600w" sizes="100vw" alt="" style="object-position:50% 50%"/><!-- P7 : visuel de Vincent du 11/12 --></div>
 
 <section id="problem" class="pslice" aria-labelledby="t-pb">
   <div class="top"><div class="k"><span class="lbl">The problem</span><span class="code">[MANUAL UT]</span></div>
@@ -103,8 +103,9 @@
   <div class="top"><div class="k"><span class="lbl">Workflow</span><span class="code">[SCAN → PATH → CELL → UT]</span></div>
   <div class="b"><h2 id="t-wf" class="h2" data-lines>Four steps, set up once, then replayed.</h2></div></div>
   <div class="flow"><div class="f" data-fade><div class="rule"></div><span class="code">01</span><h3 class="h3">Scan the part</h3><p class="small muted">A 3D scan of the zone to inspect, or the CAD file you already have.</p></div><div class="f" data-fade style="--d:100ms"><div class="rule"></div><span class="code">02</span><h3 class="h3">Generate the path</h3><p class="small muted">TrajTool plans the probe path on the surface, with a stable orientation.</p></div><div class="f" data-fade style="--d:200ms"><div class="rule"></div><span class="code">03</span><h3 class="h3">Set up the cell once</h3><p class="small muted">Robot, probe and coupling are taught once; then the path is replayable.</p></div><div class="f" data-fade style="--d:300ms"><div class="rule"></div><span class="code">04</span><h3 class="h3">Acquire UT along the path</h3><p class="small muted">Encoded acquisition along the path. A Level 2 inspector signs off acquisition and interpretation.</p></div></div>
+  <div class="media cloudbox" data-media><canvas data-cloud="path" data-shape="tee" data-angle="0.5" aria-hidden="true"></canvas><span class="illus">Illustration · not a measurement</span></div>
 </section>
-<div class="sp-l"></div><section class="wrap" aria-label="Statement"><p class="statement" data-lines>Same path, next outage.</p></section>
+<div class="sp-l"></div><section class="wrap stmt-tex"><p class="statement" data-lines>Same path, next outage.</p></section>
 
 
 <section id="cell" class="pslice" aria-labelledby="cell-h">
@@ -123,7 +124,7 @@
 <div class="sp-l" data-subnav-end></div>
 <section class="wrap" aria-label="Other domains">
   <p class="lbl dim" style="margin-bottom:1.25rem">Other domains</p>
-  <div class="mosaic"><a class="tile t-o1" href="/weld/" data-media><img src="/media/challenge-cinema-800.webp" alt="" loading="lazy" decoding="async"/><span class="kind lbl">Domain</span><span class="cap"><span><b>Welds</b><small>Long seams, nozzles, joints</small></span><svg class="arr" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span></a><a class="tile t-o2" href="/aerospace/" data-media><img src="/media/bench-cinema-1024.webp" alt="" loading="lazy" decoding="async"/><span class="kind lbl">Domain</span><span class="cap"><span><b>Aerospace</b><small>Curved and composite parts</small></span><svg class="arr" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span></a><a class="tile t-o3 ph" href="/defence/"><!-- P6 : plan à tourner, emplacement du visuel --><span class="kind lbl" style="color:var(--paper)">Domain</span><span class="cap"><span><b>Defence</b><small>Defence manufacturing parts</small></span><svg class="arr" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span></a></div>
+  <div class="mosaic"><a class="tile t-o1" href="/weld/" data-media><img src="/media/gen/p2-poster-800.webp" alt="" loading="lazy" decoding="async"/><span class="kind lbl">Domain</span><span class="cap"><span><b>Welds</b><small>Long seams, nozzles, joints</small></span><svg class="arr" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span></a><a class="tile t-o2" href="/aerospace/" data-media><img src="/media/gen/p5-800.webp" alt="" loading="lazy" decoding="async"/><span class="kind lbl">Domain</span><span class="cap"><span><b>Aerospace</b><small>Curved and composite parts</small></span><svg class="arr" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span></a><a class="tile t-o3" href="/defence/" data-media><img src="/media/gen/p6-800.webp" alt="" loading="lazy" decoding="async"/><span class="kind lbl">Domain</span><span class="cap"><span><b>Defence</b><small>Defence manufacturing parts</small></span><svg class="arr" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span></a></div>
 </section>
 <div class="sp-l"></div>
 <section class="wrap" style="padding:0 var(--m) 6rem" aria-label="Call to action">
@@ -143,5 +144,5 @@
   <div class="legal"><div><span>© 2026 ROBINSPECT SYSTEMS, LLC</span> &nbsp; <a href="/legal/">Legal notice</a><a href="/privacy/">Privacy</a></div>
   <button type="button" class="anim-switch" role="switch" aria-checked="true" aria-label="Animations on or off">Animations <span class="tr"></span><span class="st" data-on="On" data-off="Off">On</span></button></div>
 </footer>
-<script src="/assets/rx.js?v=20261211" defer></script>
+<script src="/assets/rx.js?v=20261211b" defer></script>
 </body></html>
