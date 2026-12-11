@@ -138,7 +138,7 @@ h1,h2,h3,h4,p{margin:0;font-weight:inherit}
 
 /* ---------- Bandeau annonce ---------- */
 .announce{display:grid;grid-template-columns:repeat(12,1fr);column-gap:var(--gx);align-items:stretch}
-.announce .media{grid-column:1/9;aspect-ratio:2/1}
+.announce .media{grid-column:1/9;aspect-ratio:2/1;width:100%;min-width:0}
 .announce .txt{grid-column:9/13;display:flex;flex-direction:column;justify-content:space-between;padding:.25rem 0}
 .announce .ev{display:flex;flex-direction:column;gap:.35rem;padding:1rem 0}
 @media (max-width:767px){.announce .media,.announce .txt{grid-column:1/-1}.announce .txt{margin-top:1rem}}
@@ -269,7 +269,7 @@ h1,h2,h3,h4,p{margin:0;font-weight:inherit}
 .chain .c{border-top:1px solid rgba(244,241,234,.25);padding-top:1rem;display:flex;flex-direction:column;gap:.7rem}
 .chain .c.own{border-top:2px solid var(--gold)}
 @media (max-width:767px){.chain{grid-template-columns:1fr;row-gap:1.75rem}}
-.ui-shot{margin:0 var(--m);border:1px solid var(--line)}
+.ui-shot{margin:0 var(--m);border:1px solid var(--line);overflow:hidden}
 .ui-shot img{width:100%}
 .ui-cap{display:flex;justify-content:space-between;gap:1rem;padding:.8rem var(--m) 0;color:var(--muted)}
 /* correctifs après première revue */
