@@ -1,4 +1,4 @@
-/* ROBINSPECT — maquette « rework façon Anduril ». JS léger, sans dépendance. */
+/* ROBINSPECT — scripts du site, sans dépendance. */
 (function () {
   "use strict";
   var d = document, root = d.documentElement;

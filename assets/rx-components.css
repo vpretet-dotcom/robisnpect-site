@@ -1,4 +1,4 @@
-/* ROBINSPECT — design system du rework, COMPOSANTS (2026-12-11, Chloé). Charger après rx-tokens.css. */
+/* ROBINSPECT — composants */
 *,*::before,*::after{box-sizing:border-box}
 body{margin:0;background:var(--ink);color:var(--paper);font:400 1rem/1.45 var(--f-sans);letter-spacing:-.005em;-webkit-font-smoothing:antialiased}
 img,video,canvas{display:block;max-width:100%}
@@ -272,7 +272,7 @@ h1,h2,h3,h4,p{margin:0;font-weight:inherit}
 .ui-shot{margin:0 var(--m);border:1px solid var(--line);overflow:hidden}
 .ui-shot img{width:100%}
 .ui-cap{display:flex;justify-content:space-between;gap:1rem;padding:.8rem var(--m) 0;color:var(--muted)}
-/* correctifs après première revue */
+/* ajustements */
 .tile .tag-ph{left:1rem;right:auto;top:2.6rem}
 .statement{font-size:clamp(3.2rem,8.4vw,8.25rem)}
 .tile.ph{justify-content:flex-end}
@@ -285,7 +285,7 @@ h1,h2,h3,h4,p{margin:0;font-weight:inherit}
 @media (max-width:767px){.g12>*{grid-column:1/-1!important}.ftr .cols{grid-template-columns:repeat(4,1fr)}.t-o1,.t-o2,.t-o3{grid-column:1/-1}.news .item{grid-template-columns:1fr 6rem}}
 @media (max-width:767px){.g12{row-gap:1.1rem}}
 
-/* ---------- Gabarits ajoutés (2026-12-11) : page texte, accordéon, contact, société, galerie, 404 ---------- */
+/* ---------- Gabarits : page texte, accordéon, contact, société, galerie, 404 ---------- */
 .ptext{padding:calc(var(--hdr) + 7rem) var(--m) 5rem}
 .ptext .g12{align-items:start}
 .ptext .side{grid-column:1/4;position:sticky;top:calc(var(--hdr) + 2rem)}

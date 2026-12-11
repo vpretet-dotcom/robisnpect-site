@@ -1,6 +1,4 @@
-/* ROBINSPECT — pages « habillées » du rework (simUT, Where to meet us, Watch, légal). Charger après rx-components.css.
-   Le contenu de ces pages garde son balisage et ses textes d'origine ; ce fichier le met aux tokens du design system.
-   Aucune couleur, police ou taille nouvelle : uniquement les tokens de rx-tokens.css. */
+/* ROBINSPECT — pages (simUT, rendez-vous, vidéo, légal). Charger après rx-components.css. */
 .lg{--fg:var(--paper);--mut:var(--muted);--acc:var(--gold);--ln:var(--line);color:var(--fg);padding-top:calc(var(--hdr) + 1.5rem);min-height:70vh}
 .lg.paper{--fg:var(--ink);--mut:var(--dim-p);--acc:#7a6311;--ln:var(--line-p);background:var(--paper)}
 .lg .wrap.page,.lg>.page{padding:2rem var(--m) 6rem}
@@ -142,7 +140,7 @@ body.lb-on{overflow:hidden}
 .lst li{padding:.9rem 0;border-top:1px solid var(--line);font-size:1.0625rem}
 .lst li:last-child{border-bottom:1px solid var(--line)}
 .paper .lst li{border-color:var(--line-p)}
-/* Relecture Chloé 11/12 : illustration nuage de points des domaines, texture P10 sous les phrases-manifestes */
+/* illustration nuage de points des domaines, texture sous les phrases-manifestes */
 .cloudbox{position:relative;aspect-ratio:21/9;margin-top:3.5rem;background:radial-gradient(ellipse at 50% 58%,#16130d 0%,#080807 68%);border:1px solid var(--line)}
 .cloudbox>canvas{position:absolute;inset:0;width:100%;height:100%;cursor:grab;touch-action:pan-y}
 @media(max-width:767px){.cloudbox{aspect-ratio:4/3;margin-top:2.5rem}}
