@@ -415,4 +415,22 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://robinspect-systems.com/fr/simulation-ut/composites/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://robinspect-systems.com/ut-simulation/composites/"/>
   </url>
+  <url>
+    <loc>https://robinspect-systems.com/ut-simulation/tubes/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://robinspect-systems.com/ut-simulation/tubes/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://robinspect-systems.com/fr/simulation-ut/tubes/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://robinspect-systems.com/ut-simulation/tubes/"/>
+  </url>
+  <url>
+    <loc>https://robinspect-systems.com/fr/simulation-ut/tubes/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://robinspect-systems.com/ut-simulation/tubes/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://robinspect-systems.com/fr/simulation-ut/tubes/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://robinspect-systems.com/ut-simulation/tubes/"/>
+  </url>
 </urlset>
