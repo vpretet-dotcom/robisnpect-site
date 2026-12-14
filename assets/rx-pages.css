@@ -147,3 +147,5 @@ body.lb-on{overflow:hidden}
 .stmt-tex{background:linear-gradient(rgba(5,5,5,.8),rgba(5,5,5,.9)),url(/media/gen/p10-1600.webp) center/cover;padding-block:clamp(3.5rem,7vw,6.5rem)}
 /* Mobile : les bandeaux 2.4:1 (domaines, About) deviennent 16:10, sinon l'image ne fait que 160 px de haut */
 @media(max-width:767px){main>.media[style*="2.4/1"]{aspect-ratio:16/10!important}}
+/* H1 descriptifs (R1) : meme echelle que .d2, pour tenir en 3 lignes (1440) et 4 lignes (390) */
+.d1.hd{font-size:clamp(2.2rem,4vw,3.75rem);line-height:1;letter-spacing:-.035em}
