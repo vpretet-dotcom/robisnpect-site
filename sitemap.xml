@@ -397,4 +397,22 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://robinspect-systems.com/fr/simulation-ut/soudures/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://robinspect-systems.com/ut-simulation/welds/"/>
   </url>
+  <url>
+    <loc>https://robinspect-systems.com/ut-simulation/composites/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://robinspect-systems.com/ut-simulation/composites/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://robinspect-systems.com/fr/simulation-ut/composites/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://robinspect-systems.com/ut-simulation/composites/"/>
+  </url>
+  <url>
+    <loc>https://robinspect-systems.com/fr/simulation-ut/composites/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://robinspect-systems.com/ut-simulation/composites/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://robinspect-systems.com/fr/simulation-ut/composites/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://robinspect-systems.com/ut-simulation/composites/"/>
+  </url>
 </urlset>
