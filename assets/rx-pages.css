@@ -149,3 +149,5 @@ body.lb-on{overflow:hidden}
 @media(max-width:767px){main>.media[style*="2.4/1"]{aspect-ratio:16/10!important}}
 /* H1 descriptifs (R1) : meme echelle que .d2, pour tenir en 3 lignes (1440) et 4 lignes (390) */
 .d1.hd{font-size:clamp(2.2rem,4vw,3.75rem);line-height:1;letter-spacing:-.035em}
+/* R4 : width/height sur les <img> servent au ratio (CLS) ; sans regle de hauteur propre, la hauteur reste automatique (comme avant) */
+:where(img[width][height]){height:auto}
