@@ -265,3 +265,32 @@
 
   applyAnim(); onScroll();
 })();
+
+/* Série « Why robotic NDT » (Chloé, 17/12) — à verser dans rx.js. Lecture au clic seulement, une vidéo à la fois.
+   Sans JS : la vidéo garde ses contrôles natifs (amélioration progressive). Aucun lecteur tiers, aucun cookie. */
+(function () {
+  "use strict";
+  var eps = document.querySelectorAll(".ep");
+  if (!eps.length) return;
+  function stop(ep) {
+    var v = ep.querySelector("video");
+    v.pause(); ep.classList.remove("on"); v.removeAttribute("controls");
+  }
+  eps.forEach(function (ep) {
+    var v = ep.querySelector("video"), b = ep.querySelector(".ep-play");
+    v.removeAttribute("controls");
+    b.addEventListener("click", function () {
+      eps.forEach(function (o) { if (o !== ep) stop(o); });
+      ep.classList.add("on"); v.setAttribute("controls", "");
+      var p = v.play(); if (p && p.catch) p.catch(function () {});
+      v.focus({ preventScroll: true });
+    });
+    v.addEventListener("ended", function () { stop(ep); v.currentTime = 0; b.focus({ preventScroll: true }); });
+    v.addEventListener("keydown", function (e) { if (e.key === "Escape") { stop(ep); b.focus(); } });
+  });
+  /* une vidéo qui sort de l'écran se met en pause */
+  if ("IntersectionObserver" in window) {
+    var io = new IntersectionObserver(function (es) { es.forEach(function (e) { if (!e.isIntersecting) e.target.querySelector("video").pause(); }); }, { threshold: 0 });
+    eps.forEach(function (ep) { io.observe(ep); });
+  }
+})();
