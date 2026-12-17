@@ -451,4 +451,22 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://robinspect-systems.com/fr/etude-de-faisabilite/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://robinspect-systems.com/feasibility-study/"/>
   </url>
+  <url>
+    <loc>https://robinspect-systems.com/why-robotic-ndt/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://robinspect-systems.com/why-robotic-ndt/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://robinspect-systems.com/fr/pourquoi-cnd-robotise/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://robinspect-systems.com/why-robotic-ndt/"/>
+  </url>
+  <url>
+    <loc>https://robinspect-systems.com/fr/pourquoi-cnd-robotise/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://robinspect-systems.com/why-robotic-ndt/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://robinspect-systems.com/fr/pourquoi-cnd-robotise/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://robinspect-systems.com/why-robotic-ndt/"/>
+  </url>
 </urlset>
