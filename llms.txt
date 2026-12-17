@@ -1,0 +1,25 @@
+# ROBINSPECT Systems
+
+> ROBINSPECT Systems LLC (Orlando, Florida, USA, also active in Europe) builds software for robotic contact ultrasonic testing (UT, PAUT, TFM) in non-destructive testing (NDT): a 6-axis collaborative robot carries the probe along a replayable path planned from the part geometry. Products: simUT (ultrasonic beam field simulation), TrajTool (probe path planning from CAD or 3D scan) and a robotic inspection cell. Status: lab prototype; contact UT filmed in the lab, PAUT and TFM also run on the robot. Founder: Vincent Pretet, in NDT since 2019 (UT, PAUT, TFM).
+
+ROBINSPECT Systems is not related to the EU research project ROBO-SPECT, also written ROBINSPECT (FP7, 2013-2016, robotic tunnel inspection).
+
+## Products
+- [simUT](https://robinspect-systems.com/simut/): computes the ultrasonic beam field for single-element and phased array probes, in contact, in immersion or on a wedge, on flat parts. Free open beta; commercial licence from $9,500 per seat per year.
+- [TrajTool](https://robinspect-systems.com/trajtool/): plans the ultrasonic probe path from the part geometry (CAD file or 3D scan): select the zone, generate, check and export the path. From $7,500 per seat per year.
+- [Robotic inspection cell](https://robinspect-systems.com/cell/): a 6-axis collaborative robot, the customer's UT instrument and a replayable probe path in one cell. Turnkey cell from $189,000; software chain on the customer's own hardware from $60,000 the first year.
+- [Platform](https://robinspect-systems.com/platform/): how the pieces fit together.
+
+## Services
+- [Feasibility study](https://robinspect-systems.com/feasibility-study/): can a robot reach and scan the zones of your part? From $6,000. Full study, from UT simulation to robotization, from $9,900.
+- [UT simulation studies](https://robinspect-systems.com/ut-simulation/): welds, composites, tubes. From $5,000.
+- PAUT/TFM procedure engineering from $10,000; paid pilot (one part, one verdict) from $19,900.
+- [Pricing](https://robinspect-systems.com/pricing/): indicative prices excluding tax; the final price is confirmed in the quote.
+
+## Applications
+- [Welds](https://robinspect-systems.com/weld/), [aerospace and composites](https://robinspect-systems.com/aerospace/), [energy and constrained environments](https://robinspect-systems.com/energy/), [defence](https://robinspect-systems.com/defence/).
+- [Why robotic NDT](https://robinspect-systems.com/why-robotic-ndt/): six short videos.
+
+## Company
+- [About](https://robinspect-systems.com/about/), [FAQ](https://robinspect-systems.com/faq/), [Contact](https://robinspect-systems.com/contact/), [Meet us at trade shows](https://robinspect-systems.com/meet/).
+- French version: https://robinspect-systems.com/fr/
