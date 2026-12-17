@@ -31,9 +31,9 @@
 <link rel="icon" type="image/svg+xml" href="/favicon.svg"/>
 <link rel="apple-touch-icon" href="/apple-touch-icon.png"/>
 <link rel="preload" href="/fonts/manrope-latin-66cfc0.woff2" as="font" type="font/woff2" crossorigin/>
-<link rel="stylesheet" href="/assets/rx-tokens.css?v=20261217a"/>
-<link rel="stylesheet" href="/assets/rx-components.css?v=20261217a"/>
-<link rel="stylesheet" href="/assets/rx-pages.css?v=20261217a"/>
+<link rel="stylesheet" href="/assets/rx-tokens.css?v=20261217b"/>
+<link rel="stylesheet" href="/assets/rx-components.css?v=20261217b"/>
+<link rel="stylesheet" href="/assets/rx-pages.css?v=20261217b"/>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Qu’est-ce que le CND robotisé ?","acceptedAnswer":{"@type":"Answer","text":"Un robot 6 axes déplace la sonde ultrasonore sur la pièce (soudures, panneaux courbes, formes complexes) en suivant une trajectoire reproductible, sonde à la normale de la surface, avec des données traçables. ROBINSPECT intègre ce système de contrôle, pas une cellule robotique générique."}},{"@type":"Question","name":"Un robot peut-il faire de l’UT, du PAUT ou du TFM ?","acceptedAnswer":{"@type":"Answer","text":"Oui, à condition de concevoir ensemble trajectoire, couplage et acquisition. Dans notre labo, le contrôle au contact a été filmé sur le robot ; le PAUT et le TFM y ont aussi été réalisés. Cela reste du travail de labo : aucun site client, aucune qualification."}},{"@type":"Question","name":"Pour quels secteurs ?","acceptedAnswer":{"@type":"Answer","text":"Aéronautique et spatial, énergie et nucléaire, industrie de défense, industrie lourde : partout où les pièces critiques coûtent cher à immobiliser, sont difficiles d’accès ou doivent être documentées pour un audit."}},{"@type":"Question","name":"Êtes-vous liés à une marque de robot ou d’appareil UT ?","acceptedAnswer":{"@type":"Answer","text":"Non. Nous travaillons avec toutes les marques de robots et d’appareils UT. La valeur est dans la méthode (géométrie, trajectoire, acquisition, rapport), pas dans un matériel donné."}},{"@type":"Question","name":"Êtes-vous constructeur de robots ou intégrateur ?","acceptedAnswer":{"@type":"Answer","text":"Intégrateur. Nous faisons de l’ingénierie de contrôle : géométrie, trajectoire, couplage, acquisition UT, PAUT ou TFM, et rapport."}},{"@type":"Question","name":"Travaillez-vous en milieu contraint ?","acceptedAnswer":{"@type":"Answer","text":"C’est une application visée : moins de temps en zone pour les intervenants, une trajectoire rejouable, une expertise UT derrière la cellule. Aucune intervention sur site à ce jour."}},{"@type":"Question","name":"Où est basé ROBINSPECT ?","acceptedAnswer":{"@type":"Answer","text":"À Orlando, en Floride (États-Unis). Nous travaillons aussi en Europe."}},{"@type":"Question","name":"Est-ce un produit fini ?","acceptedAnswer":{"@type":"Answer","text":"Non. ROBINSPECT Cell, notre cellule de CND automatisée, est un prototype de labo. La prochaine étape : un essai sur votre pièce. simUT est en bêta ouverte, gratuite et accessible à tous."}}]}</script>
 </head>
 <body>
@@ -46,6 +46,7 @@
       <button type="button" aria-expanded="false" aria-controls="mega" data-menu="products">Produits</button>
       <a href="/fr/plateforme/">Méthode</a>
       <a href="/fr/simulation-ut/">Simulation UT</a>
+      <a href="/fr/tarifs/">Tarifs</a>
       <a href="/fr/try/">Essayer</a>
       <button type="button" aria-expanded="false" aria-controls="mega" data-menu="company">Société</button>
     </nav>
@@ -80,7 +81,7 @@
   <div class="grp"><span class="lbl dim">Domaines</span><a href="/fr/soudure/">Soudures</a><a href="/fr/aero/">Aéronautique</a><a href="/fr/contraint/">Énergie</a><a href="/fr/defense/">Défense</a></div>
   <div class="grp"><span class="lbl dim">Produits</span><a href="/fr/cellule/">ROBINSPECT Cell</a><a href="/fr/trajtool/">TrajTool</a><a href="/fr/simut/">simUT bêta</a><a href="/fr/simulation-ut/">Études de simulation UT</a><a href="/fr/plateforme/">Méthode</a></div>
   <div class="grp"><span class="lbl dim">Société</span><a href="/fr/a-propos/">À propos</a><a href="/fr/rdv/">Où nous rencontrer</a><a href="/fr/watch/">Voir la démo en labo</a><a href="/fr/pourquoi-cnd-robotise/">Pourquoi le CND robotisé</a><a href="/fr/faq/">FAQ</a><a href="/fr/contact/">Contact</a></div>
-  <div class="grp"><a href="/fr/try/">Essayer</a></div>
+  <div class="grp"><a href="/fr/tarifs/">Tarifs</a><a href="/fr/try/">Essayer</a></div>
   <a class="btn gold" href="https://calendly.com/vpretet-robinspect-systems/30min?utm_source=robinspect-systems.com&amp;utm_medium=site&amp;utm_campaign=menu&amp;utm_content=fr" target="_blank" rel="noopener nofollow" aria-label="Prendre rendez-vous (s’ouvre dans un nouvel onglet)">Prendre rendez-vous</a>
   <div class="lang" role="group" aria-label="Langue"><a href="/faq/" hreflang="en" lang="en">EN</a><a class="on" aria-current="true" href="/fr/faq/" hreflang="fr" lang="fr">FR</a></div>
 </nav>
@@ -97,12 +98,12 @@
   <div class="cols">
     <div class="b"><a class="brand" href="/fr/"><img src="/media/logo-96.webp" alt="" width="26" height="26"/>ROBINSPECT</a><p class="small muted" style="margin-top:1rem;max-width:20rem">Contrôle ultrasonore robotisé. Orlando, Floride, États-Unis · Europe.</p></div>
     <div class="c1"><span class="lbl dim">Domaines</span><ul><li><a href="/fr/soudure/">Soudures</a></li><li><a href="/fr/aero/">Aéronautique</a></li><li><a href="/fr/contraint/">Énergie</a></li><li><a href="/fr/defense/">Défense</a></li></ul></div>
-    <div class="c2"><span class="lbl dim">Produits</span><ul><li><a href="/fr/cellule/">ROBINSPECT Cell</a></li><li><a href="/fr/trajtool/">TrajTool</a></li><li><a href="/fr/simut/">simUT</a></li><li><a href="/fr/simulation-ut/">Simulation UT</a></li><li><a href="/fr/plateforme/">Méthode</a></li></ul></div>
+    <div class="c2"><span class="lbl dim">Produits</span><ul><li><a href="/fr/cellule/">ROBINSPECT Cell</a></li><li><a href="/fr/trajtool/">TrajTool</a></li><li><a href="/fr/simut/">simUT</a></li><li><a href="/fr/simulation-ut/">Simulation UT</a></li><li><a href="/fr/plateforme/">Méthode</a></li><li><a href="/fr/tarifs/">Tarifs</a></li></ul></div>
     <div class="c3"><span class="lbl dim">Société</span><ul><li><a href="/fr/a-propos/">À propos</a></li><li><a href="/fr/rdv/">Où nous rencontrer</a></li><li><a href="/fr/watch/">Démo en labo</a></li><li><a href="/fr/pourquoi-cnd-robotise/">Pourquoi le CND robotisé</a></li><li><a href="/fr/faq/">FAQ</a></li><li><a href="/fr/contact/">Contact</a></li><li><a href="/fr/try/">Essayer en ligne</a></li></ul></div>
     <div class="c4"><span class="lbl dim">Nous parler</span><ul><li><a class="ulink" href="https://calendly.com/vpretet-robinspect-systems/30min?utm_source=robinspect-systems.com&amp;utm_medium=site&amp;utm_campaign=footer&amp;utm_content=fr" target="_blank" rel="noopener nofollow" aria-label="Prendre rendez-vous (s’ouvre dans un nouvel onglet)">Prendre rendez-vous</a></li><li><a href="https://www.linkedin.com/company/robinspect/">LinkedIn</a></li></ul></div>
   </div>
   <div class="legal"><div><span>© 2026 ROBINSPECT SYSTEMS, LLC</span> &nbsp; <a href="/fr/mentions-legales/">Mentions légales</a><a href="/fr/confidentialite/">Confidentialité</a></div>
   <button type="button" class="anim-switch" role="switch" aria-checked="true" aria-label="Animations activées ou désactivées">Animations <span class="tr"></span><span class="st" data-on="Activées" data-off="Désactivées">Activées</span></button></div>
 </footer>
-<script src="/assets/rx.js?v=20261217a" defer></script>
+<script src="/assets/rx.js?v=20261217b" defer></script>
 </body></html>
