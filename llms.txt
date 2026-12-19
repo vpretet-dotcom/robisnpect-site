@@ -1,6 +1,6 @@
 # ROBINSPECT Systems
 
-> ROBINSPECT Systems LLC (Orlando, Florida, USA, also active in Europe) builds software for robotic contact ultrasonic testing (UT, PAUT, TFM) in non-destructive testing (NDT): a 6-axis collaborative robot carries the probe along a replayable path planned from the part geometry. Products: simUT (ultrasonic beam field simulation), TrajTool (probe path planning from CAD or 3D scan) and a robotic inspection cell. Status: lab prototype; contact UT filmed in the lab, PAUT and TFM also run on the robot. Founder: Vincent Pretet, in NDT since 2019 (UT, PAUT, TFM).
+> ROBINSPECT Systems LLC (Orlando, Florida, USA, also active in Europe) builds robotic inspection software and cells for non-destructive testing (NDT): a 6-axis collaborative robot carries the probe along a replayable path planned from the part geometry. Today: contact ultrasonic testing (UT, PAUT, TFM). Products: simUT (ultrasonic beam field simulation), TrajTool (probe path planning from CAD or 3D scan) and a robotic inspection cell. Status: lab prototype; contact UT filmed in the lab, PAUT and TFM also run on the robot. Founder: Vincent Pretet, in NDT since 2019 (UT, PAUT, TFM).
 
 ROBINSPECT Systems is not related to the EU research project ROBO-SPECT, also written ROBINSPECT (FP7, 2013-2016, robotic tunnel inspection).
 
