@@ -45,6 +45,7 @@
   .big{font-size:min(14.6vw,13vh)}.h1x{font-size:min(12.6vw,10.5vh)}
   .gl .beat{bottom:1.8rem}.beat>.l:has(.huge)+.r{margin-top:1.5rem}
   .shade{background:linear-gradient(0deg,rgba(5,5,5,.94) 0,rgba(5,5,5,.74) 28%,rgba(5,5,5,.30) 50%,rgba(5,5,5,0) 66%),linear-gradient(180deg,rgba(5,5,5,.72) 0,rgba(5,5,5,.30) 11%,rgba(5,5,5,0) 20%)}
-  .gl .meta .lbl:first-child{visibility:hidden}
+  .gl .meta .lbl:first-child{display:none}.meta{flex-wrap:wrap;row-gap:.9rem}.meta .lbl:last-child{white-space:nowrap;margin-left:auto}
   .cred{display:block}.cred h2{margin-bottom:1.2rem}.cred ul{columns:1}.wide3d .media{aspect-ratio:4/5}
 }
+@media (max-width:350px){.meta .lbl:last-child{font-size:.6875rem;letter-spacing:0}}
