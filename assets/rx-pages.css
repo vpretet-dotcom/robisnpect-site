@@ -144,7 +144,7 @@ body.lb-on{overflow:hidden}
 .cloudbox{position:relative;aspect-ratio:21/9;margin-top:3.5rem;background:radial-gradient(ellipse at 50% 58%,#16130d 0%,#080807 68%);border:1px solid var(--line)}
 .cloudbox>canvas{position:absolute;inset:0;width:100%;height:100%;cursor:grab;touch-action:pan-y}
 @media(max-width:767px){.cloudbox{aspect-ratio:4/3;margin-top:2.5rem}}
-.stmt-tex{background:linear-gradient(rgba(5,5,5,.8),rgba(5,5,5,.9)),url(/media/gen/p10-1600.webp) center/cover;padding-block:clamp(3.5rem,7vw,6.5rem)}
+.stmt-tex{background:linear-gradient(rgba(5,5,5,.8),rgba(5,5,5,.9)),none;padding-block:clamp(3.5rem,7vw,6.5rem)}
 /* Mobile : les bandeaux 2.4:1 (domaines, About) deviennent 16:10, sinon l'image ne fait que 160 px de haut */
 @media(max-width:767px){main>.media[style*="2.4/1"]{aspect-ratio:16/10!important}}
 /* H1 descriptifs (R1) : meme echelle que .d2, pour tenir en 3 lignes (1440) et 4 lignes (390) */
@@ -251,3 +251,6 @@ body.lb-on{overflow:hidden}
 /* En-tête : correctif du retour à la ligne des libellés entre 1024 et 1365 px (défaut existant, aggravé par un 7e lien) */
 .nav>a,.nav>button{white-space:nowrap}
 @media(max-width:1365px){.nav{gap:1rem;font-size:.875rem}}
+
+/* Mention des rendus et des archives : lisible aussi sur une image claire */
+.illus.mention{text-align:right;line-height:1.5;color:var(--paper);background:rgba(5,5,5,.7);padding:.4rem .5rem}

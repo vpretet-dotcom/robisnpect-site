@@ -23,3 +23,5 @@ ROBINSPECT Systems is not related to the EU research project ROBO-SPECT, also wr
 ## Company
 - [About](https://robinspect-systems.com/about/), [FAQ](https://robinspect-systems.com/faq/), [Contact](https://robinspect-systems.com/contact/), [Meet us at trade shows](https://robinspect-systems.com/meet/).
 - French version: https://robinspect-systems.com/fr/
+- Ambition: https://robinspect-systems.com/ambition/ (where we want to take robotic inspection; what exists today)
+- Ambition (français): https://robinspect-systems.com/fr/ambition/
