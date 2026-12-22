@@ -19,7 +19,7 @@
     var txt = el.textContent.replace(/\s+/g, " ").trim(), i = 0, lines = el.innerHTML.split(/<br\s*\/?>/i); el.setAttribute("aria-label", txt); el.innerHTML = "";
     lines.forEach(function (html, li) {
       var dv = d.createElement("span"); dv.className = "tl"; dv.setAttribute("aria-hidden", "true");
-      html.replace(/&amp;/g, "&").replace(/\s+/g, " ").trim().split(" ").forEach(function (w, n, A) {
+      html.replace(/&amp;/g, "&").replace(/&nbsp;/g, "\u00a0").replace(/[ \t\r\n]+/g, " ").trim().split(" ").forEach(function (w, n, A) {
         var o = d.createElement("span"); o.className = "tw";
         Array.prototype.forEach.call(w, function (ch, ci) { var l = d.createElement("i"); l.style.setProperty("--i", i++); if (ch === "." && n === A.length - 1 && li === lines.length - 1 && ci === w.length - 1) l.className = "dot"; else l.textContent = ch; o.append(l); });
         dv.append(o); if (n < A.length - 1) dv.append(" ");
