@@ -13,7 +13,7 @@ ROBINSPECT Systems is not related to the EU research project ROBO-SPECT, also wr
 ## Services
 - [Feasibility study](https://robinspect-systems.com/feasibility-study/): can a robot reach and scan the zones of your part? From $6,000. Full study, from UT simulation to robotization, from $9,900.
 - [UT simulation studies](https://robinspect-systems.com/ut-simulation/): welds, composites, tubes. From $5,000.
-- PAUT/TFM procedure engineering from $10,000; paid pilot (one part, one verdict) from $19,900.
+- PAUT/TFM procedure engineering from $10,000; paid pilot (one part, one verdict) from $20,000.
 - [Pricing](https://robinspect-systems.com/pricing/): indicative prices excluding tax; the final price is confirmed in the quote.
 
 ## Applications
